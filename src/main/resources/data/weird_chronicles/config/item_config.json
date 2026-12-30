@@ -1,0 +1,862 @@
+{
+  "weird_chronicles:jade_bracelet": {
+    "attr": {
+      "health": 5,
+      "shield": 3,
+      "damage": 2
+    },
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        1,
+        5
+      ]
+    }
+  },
+  "weird_chronicles:blood_jade_necklace": {
+    "attr": {
+      "health": 8,
+      "shield": 5,
+      "damage": 3
+    },
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        3,
+        9
+      ]
+    }
+  },
+  "weird_chronicles:stone_ring_0": {
+    "unable_increase": true,
+    "stable_grade": [
+      1,
+      1
+    ],
+    "attr": {
+      "health": 2,
+      "shield": 2,
+      "damage": 2
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "ranks": [
+      200,
+      "weird_chronicles:stone_ring_1"
+    ]
+  },
+  "weird_chronicles:stone_ring_1": {
+    "unable_increase": true,
+    "stable_grade": [
+      1,
+      1
+    ],
+    "attr": {
+      "health": 3,
+      "shield": 3,
+      "damage": 3
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "ranks": [
+      500,
+      "weird_chronicles:stone_ring_2"
+    ]
+  },
+  "weird_chronicles:stone_ring_2": {
+    "unable_increase": true,
+    "stable_grade": [
+      1,
+      1
+    ],
+    "attr": {
+      "health": 4,
+      "shield": 4,
+      "damage": 4,
+      "regain": 1
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "ranks": [
+      1000,
+      "weird_chronicles:stone_ring_3"
+    ]
+  },
+  "weird_chronicles:stone_ring_3": {
+    "unable_increase": true,
+    "stable_grade": [
+      1,
+      1
+    ],
+    "attr": {
+      "health": 5,
+      "shield": 5,
+      "damage": 5,
+      "regain": 1
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "ranks": [
+      1500,
+      "weird_chronicles:stone_ring_4"
+    ]
+  },
+  "weird_chronicles:stone_ring_4": {
+    "unable_increase": true,
+    "stable_grade": [
+      1,
+      1
+    ],
+    "attr": {
+      "health": 6,
+      "shield": 6,
+      "damage": 6,
+      "regain": 2
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "ranks": [
+      2000,
+      "weird_chronicles:stone_ring_5"
+    ]
+  },
+  "weird_chronicles:stone_ring_5": {
+    "unable_increase": true,
+    "stable_grade": [
+      1,
+      1
+    ],
+    "attr": {
+      "health": 7,
+      "shield": 7,
+      "damage": 7,
+      "regain": 2
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "ranks": [
+      2500,
+      "weird_chronicles:stone_ring_6"
+    ]
+  },
+  "weird_chronicles:stone_ring_6": {
+    "unable_increase": true,
+    "stable_grade": [
+      1,
+      1
+    ],
+    "attr": {
+      "health": 8,
+      "shield": 8,
+      "damage": 8,
+      "regain": 3
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "ranks": [
+      3000,
+      "weird_chronicles:stone_ring_7"
+    ]
+  },
+  "weird_chronicles:stone_ring_7": {
+    "unable_increase": true,
+    "stable_grade": [
+      1,
+      1
+    ],
+    "attr": {
+      "health": 9,
+      "shield": 9,
+      "damage": 9,
+      "regain": 3
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "ranks": [
+      3500,
+      "weird_chronicles:stone_ring_8"
+    ]
+  },
+  "weird_chronicles:stone_ring_8": {
+    "unable_increase": true,
+    "stable_grade": [
+      1,
+      1
+    ],
+    "attr": {
+      "health": 10,
+      "shield": 10,
+      "damage": 10,
+      "regain": 4
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "ranks": [
+      5000,
+      "sword"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        10,
+        15
+      ],
+      "weird_chronicles:item_core_0": [
+        1,
+        5
+      ]
+    }
+  },
+  "weird_chronicles:hunter_heart": {
+    "attr": {
+      "health": 5,
+      "shield": 5,
+      "damage": 1,
+      "crit": 5,
+      "crit_damage": 0.2
+    },
+    "text": [
+      "  增加20%会心伤害"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        1,
+        5
+      ],
+      "weird_chronicles:item_core_0": [
+        0,
+        1
+      ]
+    }
+  },
+  "weird_chronicles:revolt_heart": {
+    "attr": {
+      "health": 8,
+      "shield": 10,
+      "dodge": 3
+    },
+    "text": [
+      "  受伤时获得§b力量I§r持续§b3s§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        1,
+        5
+      ],
+      "weird_chronicles:item_core_0": [
+        1
+      ]
+    }
+  },
+  "weird_chronicles:black_hand": {
+    "attr": {
+      "health": 5,
+      "shield": 8,
+      "damage": 1,
+      "dodge": 5
+    },
+    "text": [
+      "  攻击时有§b5%§r概率偷取§b铜币x100§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        1,
+        5
+      ],
+      "weird_chronicles:item_core_0": [
+        0,
+        1
+      ]
+    }
+  },
+  "weird_chronicles:tiger_stick": {
+    "attr": {
+      "health": 5,
+      "shield": 5,
+      "damage": 3
+    },
+    "text": [
+      "  对§b玄阶以下§r生物造成§b20%额外伤害§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        2,
+        8
+      ],
+      "weird_chronicles:item_core_0": [
+        1
+      ]
+    }
+  },
+  "weird_chronicles:tiger_bone": {
+    "attr": {
+      "health": 8,
+      "shield": 12,
+      "damage": 2,
+      "dodge": 5
+    },
+    "text": [
+      "  受伤时获得§b(自身最大生命值50%)点临时护体§r持续§b3s§r",
+      "  §7冷却60s§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        2,
+        8
+      ],
+      "weird_chronicles:item_core_0": [
+        1
+      ]
+    }
+  },
+  "weird_chronicles:experience_scroll": {
+    "attr": {
+      "health": 1,
+      "shield": 1,
+      "damage": 1,
+      "regain": 1
+    },
+    "text": [
+      "  每间隔§b10s§r获得§b2点见闻值§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        2,
+        8
+      ],
+      "weird_chronicles:item_core_0": [
+        0,
+        1
+      ]
+    }
+  },
+  "weird_chronicles:sword_shell": {
+    "attr": {
+      "health": 10,
+      "shield": 7,
+      "damage": 1
+    },
+    "text": [
+      "  对§b地阶以下§r生物造成§b10%额外伤害§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        3,
+        9
+      ],
+      "weird_chronicles:item_core_0": [
+        1,
+        2
+      ]
+    }
+  },
+  "weird_chronicles:peach_hairpin": {
+    "unable_increase": true,
+    "attr": {
+      "health": 15,
+      "shield": 15,
+      "damage": 3,
+      "dodge": 3
+    },
+    "text": [
+      "  §c无法被强化§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        2,
+        8
+      ],
+      "weird_chronicles:item_core_0": [
+        0,
+        1
+      ]
+    }
+  },
+  "weird_chronicles:spring_aegis": {
+    "attr": {
+      "health": 8,
+      "shield": 8,
+      "regain": 1
+    },
+    "text": [
+      "  受伤时瞬间§b恢复30点血量§r",
+      "  §7冷却10s§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        5,
+        10
+      ],
+      "weird_chronicles:item_core_0": [
+        2,
+        3
+      ]
+    }
+  },
+  "weird_chronicles:black_iron_essence": {
+    "attr": {
+      "health": 5,
+      "shield": 5,
+      "damage": 5,
+      "dodge": 15
+    },
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        5,
+        10
+      ],
+      "weird_chronicles:item_core_0": [
+        0,
+        1
+      ]
+    }
+  },
+  "weird_chronicles:fallen_sword_mourn": {
+    "attr": {
+      "shield": 20,
+      "dodge": 5,
+      "final_damage": 10
+    },
+    "text": [
+      "  增加10点攻击"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        10,
+        15
+      ],
+      "weird_chronicles:item_core_0": [
+        1,
+        5
+      ]
+    }
+  },
+  "weird_chronicles:demon_sword": {
+    "attr": {
+      "health": 10,
+      "shield": 5,
+      "damage": 3,
+      "crit": 5,
+      "bloodsuck": 3
+    },
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        10,
+        15
+      ],
+      "weird_chronicles:item_core_0": [
+        1,
+        5
+      ]
+    }
+  },
+  "weird_chronicles:chain_iron_strip": {
+    "attr": {
+      "health": 30,
+      "shield": 10,
+      "damage": 10,
+      "crit": 4
+    },
+    "text": [
+      "  攻击时有§b10%§r概率造成§b(目标最大生命值1%)点额外伤害§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        10,
+        15
+      ],
+      "weird_chronicles:item_core_0": [
+        1,
+        5
+      ]
+    }
+  },
+  "weird_chronicles:chain_iron_horn": {
+    "attr": {
+      "health": 50,
+      "shield": 15,
+      "damage": 15,
+      "bloodsuck": 5
+    },
+    "text": [
+      "  攻击时有§b30%§r概率造成二次伤害§r",
+      "  §7冷却3s§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        10,
+        15
+      ],
+      "weird_chronicles:item_core_0": [
+        1,
+        5
+      ]
+    }
+  },
+  "weird_chronicles:heroic_heart": {
+    "attr": {
+      "health": 30,
+      "shield": 30,
+      "damage": 20,
+      "regain": 5
+    },
+    "text": [
+      "  对§b地阶以下§r生物造成§b20%额外伤害§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_0": [
+        10,
+        15
+      ],
+      "weird_chronicles:item_core_0": [
+        1,
+        5
+      ]
+    }
+  },
+  "weird_chronicles:make_money": {
+    "attr": {
+      "health": 9,
+      "shield": 9,
+      "damage": 9,
+      "dodge": 5
+    },
+    "text": [
+      "  增加20%钱币收益"
+    ]
+  },
+  "weird_chronicles:shroud": {
+    "attr": {
+      "health": 50,
+      "shield": 50,
+      "damage": 25
+    },
+    "text": [
+      "  不受瘴气影响"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_1": [
+        1,
+        5
+      ],
+      "weird_chronicles:item_core_1": [
+        0,
+        1
+      ]
+    }
+  },
+  "weird_chronicles:karma": {
+    "attr": {
+      "health": 70,
+      "shield": 70,
+      "damage": 30
+    },
+    "text": [
+      "  攻击时有§b50%§r概率造成50%伤害§r",
+      "  攻击时有§b50%§r概率造成200%伤害§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_1": [
+        2,
+        8
+      ],
+      "weird_chronicles:item_core_1": [
+        1
+      ]
+    }
+  },
+  "weird_chronicles:blast": {
+    "attr": {
+      "health": -50,
+      "shield": -50,
+      "damage": 100
+    },
+    "text": [
+      "  死亡时对半径6格内生命造成§b(自身最大生命值1000%)点伤害§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_1": [
+        1,
+        5
+      ],
+      "weird_chronicles:item_core_1": [
+        0,
+        1
+      ]
+    }
+  },
+  "weird_chronicles:refraction": {
+    "attr": {
+      "health": 30,
+      "shield": 30,
+      "damage": 30,
+      "dodge": 10
+    },
+    "loot": {
+      "weird_chronicles:item_chip_1": [
+        2,
+        8
+      ],
+      "weird_chronicles:item_core_1": [
+        1
+      ]
+    }
+  },
+  "weird_chronicles:corpse_talisman": {
+    "attr": {
+      "health": 100,
+      "shield": 100,
+      "damage": 50
+    },
+    "text": [
+      "  受伤时有§b10%§r概率召唤跳尸§r",
+      "  §7冷却15s§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_1": [
+        3,
+        9
+      ],
+      "weird_chronicles:item_core_1": [
+        1,
+        2
+      ]
+    }
+  },
+  "weird_chronicles:fox_tail": {
+    "attr": {
+      "health": 120,
+      "shield": 40,
+      "damage": 120
+    },
+    "text": [
+      "  受致命伤时获得§b速度III与抗性提升V§r持续§b3s§r",
+      "  §7冷却120s§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_1": [
+        3,
+        9
+      ],
+      "weird_chronicles:item_core_1": [
+        1,
+        2
+      ]
+    }
+  },
+  "weird_chronicles:suppress_evil": {
+    "attr": {
+      "health": 150,
+      "shield": 50,
+      "damage": 150
+    },
+    "text": [
+      "  对§b天阶以下§r生物造成§b15%额外伤害§r"
+    ],
+    "loot": {
+      "weird_chronicles:item_chip_1": [
+        3,
+        9
+      ],
+      "weird_chronicles:item_core_1": [
+        1,
+        2
+      ]
+    }
+  },
+  "weird_chronicles:god_heart": {
+    "unable_increase": true,
+    "force_bind": true,
+    "stable_grade": [
+      4,
+      1
+    ],
+    "attr": {
+      "shield": 1000,
+      "damage": 1000,
+      "regain": 1000,
+      "dodge": 1000,
+      "crit": 1000,
+      "bloodsuck": 1000,
+      "crit_damage": 10
+    },
+    "text": [
+      "  §6获得无上之力但§c无法卸下§r",
+      "  §c无法被强化§r"
+    ]
+  },
+  "weird_chronicles:soul_talisman_pheasant": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 20,
+      "damage": 5
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        2
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_boar_king": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 30,
+      "damage": 10
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        4
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_red_tiger": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 25,
+      "damage": 15
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        4
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_peach_fairy": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 30,
+      "damage": 15
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        6
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_sword_sparrow": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 20,
+      "damage": 8
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        4
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_sword_rhinoceros": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 30,
+      "damage": 8
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        2
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_sworder": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 40,
+      "damage": 20
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        10
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_chain_iron_beast": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 50,
+      "damage": 20
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        12
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_nianshow": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 50,
+      "damage": 20
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        14
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_bamboo_ghost": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 30,
+      "damage": 15
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        2
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_zombie_qing": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 40,
+      "damage": 20
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        3
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_drought_demon": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 100,
+      "damage": 50
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        20
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_disaster_fox": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 100,
+      "damage": 50
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        20
+      ]
+    }
+  },
+  "weird_chronicles:soul_talisman_zhongkui": {
+    "soul_talisman": true,
+    "attr": {
+      "shield": 150,
+      "damage": 70
+    },
+    "loot": {
+      "weird_chronicles:soul_crystal": [
+        20
+      ]
+    }
+  }
+}

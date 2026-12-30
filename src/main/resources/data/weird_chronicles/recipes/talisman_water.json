@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:paper_yellow"
+    },
+    {
+      "item": "weird_chronicles:cinnabar"
+    },
+    {
+      "item": "weird_chronicles:spirit_grass_water"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:talisman_water",
+    "count": 1
+  }
+}

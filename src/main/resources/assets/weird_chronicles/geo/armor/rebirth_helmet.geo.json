@@ -1,0 +1,147 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.rebirth_helmet",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 4,
+        "visible_bounds_offset": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "pivot": [
+            0.0,
+            24.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                35.0,
+                -5.0
+              ],
+              "uv": [
+                0,
+                42
+              ],
+              "size": [
+                8,
+                1,
+                1
+              ]
+            },
+            {
+              "origin": [
+                -4.0,
+                35.0,
+                4.0
+              ],
+              "uv": [
+                0,
+                42
+              ],
+              "size": [
+                8,
+                1,
+                1
+              ]
+            },
+            {
+              "origin": [
+                -5.0,
+                35.0,
+                -4.0
+              ],
+              "uv": [
+                43,
+                19
+              ],
+              "size": [
+                1,
+                1,
+                8
+              ]
+            },
+            {
+              "origin": [
+                4.0,
+                35.0,
+                -4.0
+              ],
+              "uv": [
+                43,
+                19
+              ],
+              "size": [
+                1,
+                1,
+                8
+              ]
+            },
+            {
+              "origin": [
+                -4.5,
+                23.5,
+                -4.5
+              ],
+              "inflate": 0.5,
+              "uv": [
+                0,
+                0
+              ],
+              "size": [
+                9,
+                9,
+                9
+              ]
+            },
+            {
+              "origin": [
+                5.0,
+                23.5,
+                -3.5
+              ],
+              "inflate": 0.5,
+              "uv": [
+                23,
+                50
+              ],
+              "size": [
+                2,
+                7,
+                7
+              ]
+            },
+            {
+              "origin": [
+                -7.0,
+                23.5,
+                -3.5
+              ],
+              "inflate": 0.5,
+              "uv": [
+                23,
+                50
+              ],
+              "mirror": true,
+              "size": [
+                2,
+                7,
+                7
+              ]
+            }
+          ],
+          "name": "armorHead"
+        }
+      ]
+    }
+  ]
+}

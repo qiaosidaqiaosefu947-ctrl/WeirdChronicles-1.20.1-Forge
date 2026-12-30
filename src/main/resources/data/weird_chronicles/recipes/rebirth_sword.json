@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  o",
+    "xo ",
+    "ux "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:rebirth"
+    },
+    "u": {
+      "item": "minecraft:stick"
+    },
+    "o": {
+      "item": "weird_chronicles:yama_token"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:rebirth_sword",
+    "count": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.4,
+  "effects": {
+    "sky_color": 2896674,
+    "fog_color": 7238448,
+    "water_color": 16252775,
+    "water_fog_color": 16252775,
+    "grass_color": 4938298,
+    "foliage_color": 4017199,
+    "particle": {
+      "options": {
+        "type": "minecraft:ash"
+      },
+      "probability": 0.02
+    }
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "weird_chronicles:dim_reed",
+      "weird_chronicles:dim_reed_tall",
+      "weird_chronicles:dim_ghost_grass",
+      "weird_chronicles:dim_wrong_soul_grass",
+      "weird_chronicles:dim_wrong_soul_flower",
+      "weird_chronicles:dim_wrong_soul_ore",
+      "weird_chronicles:dim_dark_soul_ore",
+      "weird_chronicles:dim_ghostfire_huaishu0",
+      "weird_chronicles:dim_ghostfire_huaishu1",
+      "weird_chronicles:dim_ghostfire_huaishu2",
+      "weird_chronicles:dim_ghostfire_huaishu3",
+      "weird_chronicles:dim_ghostfire_gaoshu_0",
+      "weird_chronicles:dim_ghostfire_gaoshu_1",
+      "weird_chronicles:dim_ghostfire_gaoshu_2",
+      "weird_chronicles:dim_ghostfire_gaoshu_3",
+      "weird_chronicles:dim_ghostfire_gaoshu_4",
+      "weird_chronicles:dim_ghostfire_gufen0",
+      "weird_chronicles:dim_ghostfire_gufen1",
+      "weird_chronicles:dim_ghostfire_zhenhunbei",
+      "weird_chronicles:dim_ghostfire_luanzanggang"
+    ],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

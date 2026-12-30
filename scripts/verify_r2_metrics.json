@@ -1,0 +1,24 @@
+{
+  "java_files": 87,
+  "json_mcmeta_files": 1630,
+  "entity_config_total": 71,
+  "entity_config_ranked": 70,
+  "entity_config_ignored": 1,
+  "registered_blocks": 117,
+  "nbt_structures": 128,
+  "nbt_total_blocks": 643955,
+  "nbt_total_entities": 26,
+  "nbt_chest_loot_bindings": 19,
+  "particle_callsites": 22,
+  "particle_caller_files": [
+    "ActiveItemAndProjectileService.java",
+    "BlockEventHandler.java",
+    "BossSkillRegistry.java",
+    "CombatEventHandler.java",
+    "IncreaseAndAppraisalService.java",
+    "WeirdProjectileEntity.java",
+    "WorldGameplayEventHandler.java"
+  ],
+  "total_port_files": 2886,
+  "failures_count": 0
+}

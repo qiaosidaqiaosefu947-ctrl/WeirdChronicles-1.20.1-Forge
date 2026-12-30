@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  o",
+    " x ",
+    "x  "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:nianshow_horn"
+    },
+    "o": {
+      "item": "weird_chronicles:weird_chronicles_red_lantern"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:lantern_sword",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:weird_chronicles_peach_log"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:weird_chronicles_peach_plank",
+    "count": 4
+  }
+}

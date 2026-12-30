@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "weird_chronicles:overworld_cinnabar_ore",
+    "weird_chronicles:overworld_tungsten_steel_ore",
+    "weird_chronicles:overworld_jade_ore",
+    "weird_chronicles:overworld_black_iron_ore",
+    "weird_chronicles:overworld_blood_jade_ore"
+  ],
+  "step": "underground_ores"
+}

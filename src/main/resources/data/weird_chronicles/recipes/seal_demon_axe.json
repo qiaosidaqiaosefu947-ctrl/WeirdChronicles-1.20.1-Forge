@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "oo ",
+    "oux",
+    " u "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:black_iron_ingot"
+    },
+    "u": {
+      "item": "minecraft:stick"
+    },
+    "o": {
+      "item": "weird_chronicles:seal_demon_stone"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:seal_demon_axe",
+    "count": 1
+  }
+}

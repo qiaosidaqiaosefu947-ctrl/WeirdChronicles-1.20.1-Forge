@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xux",
+    "uou",
+    "xux"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:item_chip_0"
+    },
+    "u": {
+      "item": "weird_chronicles:mountain_weapon"
+    },
+    "o": {
+      "item": "weird_chronicles:item_core_0"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:experience_scroll",
+    "count": 1
+  }
+}

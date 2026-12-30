@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "weird_chronicles:item/soul_talisman_bamboo_ghost"
+  }
+}

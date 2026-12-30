@@ -1,0 +1,11 @@
+{
+  "type": "weird_chronicles:jingyang_ridge",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "weird_chronicles:jingyang_ridge",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "weird_chronicles:jingyang_ridge"
+    }
+  }
+}

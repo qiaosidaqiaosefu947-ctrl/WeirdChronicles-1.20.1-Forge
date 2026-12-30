@@ -1,0 +1,11 @@
+{
+  "type": "weird_chronicles:boar_forest",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "weird_chronicles:boar_forest",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "weird_chronicles:boar_forest"
+    }
+  }
+}

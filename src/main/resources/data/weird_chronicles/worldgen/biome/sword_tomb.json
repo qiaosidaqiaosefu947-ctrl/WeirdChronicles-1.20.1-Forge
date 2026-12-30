@@ -1,0 +1,50 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.5,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 14069867,
+    "fog_color": 15579212,
+    "water_color": 15579212,
+    "water_fog_color": 15579212,
+    "grass_color": 9470285,
+    "foliage_color": 10387789
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "weird_chronicles:overworld_cinnabar_ore",
+      "weird_chronicles:overworld_jade_ore",
+      "weird_chronicles:overworld_tungsten_steel_ore",
+      "weird_chronicles:overworld_black_iron_ore",
+      "weird_chronicles:overworld_blood_jade_ore"
+    ],
+    [],
+    [],
+    [
+      "weird_chronicles:overworld_berry",
+      "weird_chronicles:overworld_gravel",
+      "weird_chronicles:dim_sword_kushu_0",
+      "weird_chronicles:dim_sword_kushu_1",
+      "weird_chronicles:dim_sword_kushu_2",
+      "weird_chronicles:dim_sword_kushu_3",
+      "weird_chronicles:dim_sword_kushu_4",
+      "weird_chronicles:dim_sword_jian_0",
+      "weird_chronicles:dim_sword_xuankongjian_0",
+      "weird_chronicles:dim_sword_jian_1",
+      "weird_chronicles:dim_sword_xuankongjian_1",
+      "weird_chronicles:dim_sword_jian_2",
+      "weird_chronicles:dim_sword_xuankongjian_2",
+      "weird_chronicles:dim_sword_fengjiantai"
+    ],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

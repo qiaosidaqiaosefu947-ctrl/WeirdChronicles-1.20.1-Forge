@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "weird_chronicles:gloomy_brick",
+    "weird_chronicles:ruin_brick",
+    "weird_chronicles:weird_chronicles_black_iron_block",
+    "weird_chronicles:weird_chronicles_black_iron_ore",
+    "weird_chronicles:weird_chronicles_blood_jade_ore",
+    "weird_chronicles:weird_chronicles_jade_ore",
+    "weird_chronicles:weird_chronicles_tungsten_steel_block",
+    "weird_chronicles:weird_chronicles_tungsten_steel_ore"
+  ]
+}

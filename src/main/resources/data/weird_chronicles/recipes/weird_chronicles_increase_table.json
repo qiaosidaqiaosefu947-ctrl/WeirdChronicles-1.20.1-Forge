@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xo "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:weird_chronicles_tungsten_steel_block"
+    },
+    "o": {
+      "item": "minecraft:anvil"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:weird_chronicles_increase_table",
+    "count": 1
+  }
+}

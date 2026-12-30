@@ -1,0 +1,96 @@
+[
+  {
+    "suit": [
+      "weird_chronicles:hunter_helmet",
+      "weird_chronicles:hunter_chestplate",
+      "weird_chronicles:hunter_leggings",
+      "weird_chronicles:hunter_boots"
+    ],
+    "attr": {
+      "damage": 5
+    }
+  },
+  {
+    "suit": [
+      "weird_chronicles:tungsten_steel_helmet",
+      "weird_chronicles:tungsten_steel_chestplate",
+      "weird_chronicles:tungsten_steel_leggings",
+      "weird_chronicles:tungsten_steel_boots"
+    ],
+    "attr": {
+      "health": 10
+    }
+  },
+  {
+    "suit": [
+      "weird_chronicles:heroic_helmet",
+      "weird_chronicles:heroic_chestplate",
+      "weird_chronicles:heroic_leggings",
+      "weird_chronicles:heroic_boots"
+    ],
+    "attr": {
+      "health": 15,
+      "damage": 5
+    }
+  },
+  {
+    "suit": [
+      "weird_chronicles:black_iron_helmet",
+      "weird_chronicles:black_iron_chestplate",
+      "weird_chronicles:black_iron_leggings",
+      "weird_chronicles:black_iron_boots"
+    ],
+    "attr": {
+      "health": 20,
+      "damage": 10
+    }
+  },
+  {
+    "suit": [
+      "weird_chronicles:seal_demon_helmet",
+      "weird_chronicles:seal_demon_chestplate",
+      "weird_chronicles:seal_demon_leggings",
+      "weird_chronicles:seal_demon_boots"
+    ],
+    "attr": {
+      "health": 60,
+      "damage": 30
+    }
+  },
+  {
+    "suit": [
+      "weird_chronicles:wrong_soul_helmet",
+      "weird_chronicles:wrong_soul_chestplate",
+      "weird_chronicles:wrong_soul_leggings",
+      "weird_chronicles:wrong_soul_boots"
+    ],
+    "attr": {
+      "health": 100,
+      "damage": 50
+    }
+  },
+  {
+    "suit": [
+      "weird_chronicles:rebirth_helmet",
+      "weird_chronicles:rebirth_chestplate",
+      "weird_chronicles:rebirth_leggings",
+      "weird_chronicles:rebirth_boots"
+    ],
+    "attr": {
+      "health": 150,
+      "damage": 75
+    }
+  },
+  {
+    "suit": [
+      "weird_chronicles:yama_helmet",
+      "weird_chronicles:yama_chestplate",
+      "weird_chronicles:yama_leggings",
+      "weird_chronicles:yama_boots"
+    ],
+    "attr": {
+      "health": 200,
+      "damage": 100
+    }
+  }
+]

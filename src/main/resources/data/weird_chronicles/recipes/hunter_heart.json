@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " x ",
+    "xox",
+    "uxu"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:item_chip_0"
+    },
+    "u": {
+      "item": "weird_chronicles:poacher_weapon"
+    },
+    "o": {
+      "item": "weird_chronicles:item_core_0"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:hunter_heart",
+    "count": 1
+  }
+}

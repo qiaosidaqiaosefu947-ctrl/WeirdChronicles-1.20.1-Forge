@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  o",
+    "xo ",
+    "ux "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:quality_hides"
+    },
+    "u": {
+      "item": "minecraft:stick"
+    },
+    "o": {
+      "item": "weird_chronicles:quality_bone"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:heroic_sword",
+    "count": 1
+  }
+}

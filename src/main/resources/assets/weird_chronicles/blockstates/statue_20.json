@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "weird_chronicles:block/statue_20"
+    },
+    "facing=east": {
+      "model": "weird_chronicles:block/statue_20",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "weird_chronicles:block/statue_20",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "weird_chronicles:block/statue_20",
+      "y": 270
+    }
+  }
+}

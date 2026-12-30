@@ -1,0 +1,138 @@
+{
+  "weird_chronicles:hunter_helmet": {
+    "shield": 2
+  },
+  "weird_chronicles:hunter_chestplate": {
+    "shield": 5
+  },
+  "weird_chronicles:hunter_leggings": {
+    "shield": 4
+  },
+  "weird_chronicles:hunter_boots": {
+    "shield": 2
+  },
+  "weird_chronicles:tungsten_steel_helmet": {
+    "shield": 5
+  },
+  "weird_chronicles:tungsten_steel_chestplate": {
+    "shield": 8
+  },
+  "weird_chronicles:tungsten_steel_leggings": {
+    "shield": 6
+  },
+  "weird_chronicles:tungsten_steel_boots": {
+    "shield": 5
+  },
+  "weird_chronicles:heroic_helmet": {
+    "shield": 10,
+    "damage": 1
+  },
+  "weird_chronicles:heroic_chestplate": {
+    "shield": 10,
+    "damage": 3
+  },
+  "weird_chronicles:heroic_leggings": {
+    "shield": 10,
+    "damage": 2
+  },
+  "weird_chronicles:heroic_boots": {
+    "shield": 10,
+    "damage": 1
+  },
+  "weird_chronicles:black_iron_helmet": {
+    "shield": 15,
+    "damage": 2
+  },
+  "weird_chronicles:black_iron_chestplate": {
+    "shield": 15,
+    "damage": 6
+  },
+  "weird_chronicles:black_iron_leggings": {
+    "shield": 15,
+    "damage": 4
+  },
+  "weird_chronicles:black_iron_boots": {
+    "shield": 15,
+    "damage": 2
+  },
+  "weird_chronicles:seal_demon_helmet": {
+    "shield": 20,
+    "damage": 5
+  },
+  "weird_chronicles:seal_demon_chestplate": {
+    "shield": 20,
+    "damage": 8
+  },
+  "weird_chronicles:seal_demon_leggings": {
+    "shield": 20,
+    "damage": 6
+  },
+  "weird_chronicles:seal_demon_boots": {
+    "shield": 20,
+    "damage": 5
+  },
+  "weird_chronicles:cow_helmet": {
+    "shield": 20,
+    "damage": 20
+  },
+  "weird_chronicles:wrong_soul_helmet": {
+    "health": 25,
+    "shield": 50,
+    "damage": 15
+  },
+  "weird_chronicles:wrong_soul_chestplate": {
+    "health": 25,
+    "shield": 50,
+    "damage": 15
+  },
+  "weird_chronicles:wrong_soul_leggings": {
+    "health": 25,
+    "shield": 50,
+    "damage": 15
+  },
+  "weird_chronicles:wrong_soul_boots": {
+    "health": 25,
+    "shield": 50,
+    "damage": 15
+  },
+  "weird_chronicles:rebirth_helmet": {
+    "health": 35,
+    "shield": 75,
+    "damage": 25
+  },
+  "weird_chronicles:rebirth_chestplate": {
+    "health": 35,
+    "shield": 75,
+    "damage": 25
+  },
+  "weird_chronicles:rebirth_leggings": {
+    "health": 35,
+    "shield": 75,
+    "damage": 25
+  },
+  "weird_chronicles:rebirth_boots": {
+    "health": 35,
+    "shield": 75,
+    "damage": 25
+  },
+  "weird_chronicles:yama_helmet": {
+    "health": 50,
+    "shield": 100,
+    "damage": 35
+  },
+  "weird_chronicles:yama_chestplate": {
+    "health": 50,
+    "shield": 100,
+    "damage": 35
+  },
+  "weird_chronicles:yama_leggings": {
+    "health": 50,
+    "shield": 100,
+    "damage": 35
+  },
+  "weird_chronicles:yama_boots": {
+    "health": 50,
+    "shield": 100,
+    "damage": 35
+  }
+}

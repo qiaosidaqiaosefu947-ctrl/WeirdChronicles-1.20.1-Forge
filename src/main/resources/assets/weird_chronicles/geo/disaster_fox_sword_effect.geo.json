@@ -1,0 +1,145 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "bones": [
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            -90,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -21,
+                -8,
+                -30
+              ],
+              "uv": [
+                130,
+                213
+              ],
+              "size": [
+                42,
+                42,
+                0
+              ]
+            }
+          ],
+          "name": "bone4"
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            -90,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -21,
+                -8,
+                -30
+              ],
+              "uv": [
+                130,
+                213
+              ],
+              "size": [
+                42,
+                42,
+                0
+              ]
+            }
+          ],
+          "name": "bone2"
+        },
+        {
+          "pivot": [
+            0,
+            2,
+            0
+          ],
+          "rotation": [
+            -90,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -21,
+                5,
+                -35
+              ],
+              "uv": [
+                130,
+                213
+              ],
+              "size": [
+                42,
+                42,
+                0
+              ]
+            }
+          ],
+          "name": "bone"
+        },
+        {
+          "pivot": [
+            0,
+            8,
+            -17
+          ],
+          "rotation": [
+            -90,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -21,
+                11,
+                -52
+              ],
+              "uv": [
+                130,
+                213
+              ],
+              "size": [
+                42,
+                42,
+                0
+              ]
+            }
+          ],
+          "name": "bone3"
+        }
+      ],
+      "description": {
+        "texture_height": 256,
+        "visible_bounds_offset": [
+          0,
+          1.75,
+          0
+        ],
+        "texture_width": 256,
+        "visible_bounds_width": 7,
+        "identifier": "geometry.disaster_fox_sword_effect",
+        "visible_bounds_height": 4.5
+      }
+    }
+  ]
+}

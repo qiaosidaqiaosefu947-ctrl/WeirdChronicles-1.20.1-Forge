@@ -1,0 +1,19 @@
+{
+  "feature": "weird_chronicles:dim_jingyang_jiuguan",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 180
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

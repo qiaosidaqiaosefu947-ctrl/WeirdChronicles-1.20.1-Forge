@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "weird_chronicles:beast_meat_raw"
+  },
+  "result": "weird_chronicles:beast_meat_cooked",
+  "experience": 0.35,
+  "cookingtime": 200
+}

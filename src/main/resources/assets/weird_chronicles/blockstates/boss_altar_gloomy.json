@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "weird_chronicles:block/boss_altar_gloomy"
+    },
+    "facing=east": {
+      "model": "weird_chronicles:block/boss_altar_gloomy"
+    },
+    "facing=south": {
+      "model": "weird_chronicles:block/boss_altar_gloomy"
+    },
+    "facing=west": {
+      "model": "weird_chronicles:block/boss_altar_gloomy"
+    }
+  }
+}

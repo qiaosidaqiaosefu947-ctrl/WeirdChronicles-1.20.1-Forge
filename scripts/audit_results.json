@@ -1,0 +1,1391 @@
+{
+  "java_static": {
+    "total_files": 87,
+    "syntax_errors": [],
+    "dedicated_server_import_leaks": [
+      "src/main/java/com/weirdchronicles/item/WeirdGeoAxeItem.java:L3: import com.weirdchronicles.client.renderer.WeirdGeoItemRenderer;",
+      "src/main/java/com/weirdchronicles/item/WeirdGeoAxeItem.java:L4: import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;",
+      "src/main/java/com/weirdchronicles/item/WeirdGeoBlockItem.java:L3: import com.weirdchronicles.client.WeirdGeoBlockItemRenderer;",
+      "src/main/java/com/weirdchronicles/item/WeirdGeoBlockItem.java:L4: import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;",
+      "src/main/java/com/weirdchronicles/item/WeirdGeoPickaxeItem.java:L3: import com.weirdchronicles.client.renderer.WeirdGeoItemRenderer;",
+      "src/main/java/com/weirdchronicles/item/WeirdGeoPickaxeItem.java:L4: import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;",
+      "src/main/java/com/weirdchronicles/item/WeirdGeoShovelItem.java:L3: import com.weirdchronicles.client.renderer.WeirdGeoItemRenderer;",
+      "src/main/java/com/weirdchronicles/item/WeirdGeoShovelItem.java:L4: import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;",
+      "src/main/java/com/weirdchronicles/item/WeirdGeoSwordItem.java:L3: import com.weirdchronicles.client.renderer.WeirdGeoItemRenderer;",
+      "src/main/java/com/weirdchronicles/item/WeirdGeoSwordItem.java:L4: import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;"
+    ]
+  },
+  "registries": {
+    "blocks": 117,
+    "standalone_items": 337,
+    "total_items_including_blockitems": 454,
+    "entities": 105,
+    "effects": 8,
+    "sounds": 27,
+    "dimensions": 10,
+    "weird_bow_items": 7,
+    "geo_3d_weapons": 34
+  },
+  "json_syntax": {
+    "total": 1630,
+    "errors": []
+  },
+  "recipes": {
+    "total": 151,
+    "bad_refs": []
+  },
+  "quests": {
+    "total": 30,
+    "java_triggered_tags": [
+      "0",
+      "10",
+      "19",
+      "7"
+    ],
+    "issues": [
+      "main29: next quest 'main31' does not exist (original pack defect)"
+    ]
+  },
+  "spawn_rules": {
+    "total": 29,
+    "empty_dimension_rules": 0,
+    "bad_entities": []
+  },
+  "structures": {
+    "total": 128,
+    "errors": [],
+    "stateful_structures": 100,
+    "stateful_palette_entries": 1612,
+    "block_entities": 1328,
+    "mob_spawners": 14,
+    "banners": 898,
+    "builtin_entities": 26,
+    "details": [
+      {
+        "name": "baishu_0",
+        "size": "16x21x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "baishu_1",
+        "size": "16x22x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "baishu_2",
+        "size": "16x21x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "baishu_3",
+        "size": "16x25x16",
+        "palette": 3,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "baishu_4",
+        "size": "16x28x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "baishu_5",
+        "size": "16x37x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "baishu_6",
+        "size": "16x36x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "baishu_7",
+        "size": "16x42x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "baishu_8",
+        "size": "16x43x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "baishu_9",
+        "size": "16x57x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengdufeixu0",
+        "size": "16x13x16",
+        "palette": 16,
+        "stateful": 8,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengdufeixu1",
+        "size": "16x16x16",
+        "palette": 13,
+        "stateful": 4,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengdufeixu2",
+        "size": "16x16x16",
+        "palette": 21,
+        "stateful": 7,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengdufeixu3",
+        "size": "16x14x16",
+        "palette": 15,
+        "stateful": 5,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengdufeixu4",
+        "size": "16x19x16",
+        "palette": 11,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengjiantai",
+        "size": "16x55x16",
+        "palette": 46,
+        "stateful": 36,
+        "block_entities": 2,
+        "spawners": 2,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_0",
+        "size": "16x242x16",
+        "palette": 7,
+        "stateful": 5,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_1",
+        "size": "16x242x16",
+        "palette": 59,
+        "stateful": 42,
+        "block_entities": 24,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_10",
+        "size": "16x242x16",
+        "palette": 96,
+        "stateful": 60,
+        "block_entities": 264,
+        "spawners": 0,
+        "banners": 228,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_11",
+        "size": "16x242x16",
+        "palette": 63,
+        "stateful": 44,
+        "block_entities": 24,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_12",
+        "size": "16x242x16",
+        "palette": 11,
+        "stateful": 8,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_13",
+        "size": "16x242x16",
+        "palette": 76,
+        "stateful": 48,
+        "block_entities": 36,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_14",
+        "size": "16x242x16",
+        "palette": 74,
+        "stateful": 48,
+        "block_entities": 24,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_15",
+        "size": "16x242x16",
+        "palette": 9,
+        "stateful": 7,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_2",
+        "size": "16x242x16",
+        "palette": 58,
+        "stateful": 41,
+        "block_entities": 24,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_3",
+        "size": "16x242x16",
+        "palette": 5,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_4",
+        "size": "16x242x16",
+        "palette": 61,
+        "stateful": 41,
+        "block_entities": 24,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_5",
+        "size": "16x242x16",
+        "palette": 96,
+        "stateful": 61,
+        "block_entities": 228,
+        "spawners": 0,
+        "banners": 204,
+        "entities": 1
+      },
+      {
+        "name": "fengmo_6",
+        "size": "16x242x16",
+        "palette": 95,
+        "stateful": 62,
+        "block_entities": 240,
+        "spawners": 0,
+        "banners": 204,
+        "entities": 1
+      },
+      {
+        "name": "fengmo_7",
+        "size": "16x242x16",
+        "palette": 58,
+        "stateful": 40,
+        "block_entities": 24,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "fengmo_8",
+        "size": "16x242x16",
+        "palette": 69,
+        "stateful": 47,
+        "block_entities": 24,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 12
+      },
+      {
+        "name": "fengmo_9",
+        "size": "16x242x16",
+        "palette": 92,
+        "stateful": 58,
+        "block_entities": 253,
+        "spawners": 1,
+        "banners": 228,
+        "entities": 1
+      },
+      {
+        "name": "gaoshu_0",
+        "size": "16x27x16",
+        "palette": 3,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "gaoshu_1",
+        "size": "16x30x16",
+        "palette": 3,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "gaoshu_2",
+        "size": "16x36x16",
+        "palette": 3,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "gaoshu_3",
+        "size": "16x28x16",
+        "palette": 3,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "gaoshu_4",
+        "size": "16x27x16",
+        "palette": 3,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "gufen0",
+        "size": "16x17x16",
+        "palette": 22,
+        "stateful": 9,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "gufen1",
+        "size": "16x17x16",
+        "palette": 22,
+        "stateful": 9,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "huaishu0",
+        "size": "16x35x16",
+        "palette": 4,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "huaishu1",
+        "size": "16x41x16",
+        "palette": 4,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "huaishu2",
+        "size": "16x42x16",
+        "palette": 4,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "huaishu3",
+        "size": "16x56x16",
+        "palette": 4,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "huyaojitan",
+        "size": "16x15x16",
+        "palette": 24,
+        "stateful": 4,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "jian_0",
+        "size": "16x35x16",
+        "palette": 19,
+        "stateful": 15,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "jian_1",
+        "size": "16x21x16",
+        "palette": 20,
+        "stateful": 17,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "jian_2",
+        "size": "16x35x16",
+        "palette": 19,
+        "stateful": 15,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "jiange_0",
+        "size": "16x39x16",
+        "palette": 64,
+        "stateful": 54,
+        "block_entities": 4,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "jiange_1",
+        "size": "16x39x16",
+        "palette": 33,
+        "stateful": 25,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "jiange_2",
+        "size": "16x39x16",
+        "palette": 73,
+        "stateful": 61,
+        "block_entities": 4,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "jiange_3",
+        "size": "16x39x16",
+        "palette": 33,
+        "stateful": 25,
+        "block_entities": 1,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "jiuguan",
+        "size": "16x23x16",
+        "palette": 53,
+        "stateful": 42,
+        "block_entities": 2,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "jushi",
+        "size": "16x4x16",
+        "palette": 15,
+        "stateful": 11,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "juxingtaoshu_0",
+        "size": "16x25x16",
+        "palette": 8,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "juxingtaoshu_1",
+        "size": "16x25x16",
+        "palette": 10,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "juxingtaoshu_2",
+        "size": "16x25x16",
+        "palette": 8,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "juxingtaoshu_3",
+        "size": "16x25x16",
+        "palette": 9,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "kushu_0",
+        "size": "16x22x16",
+        "palette": 6,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "kushu_1",
+        "size": "16x20x16",
+        "palette": 6,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "kushu_2",
+        "size": "16x25x16",
+        "palette": 5,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "kushu_3",
+        "size": "16x15x16",
+        "palette": 7,
+        "stateful": 5,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "kushu_4",
+        "size": "16x16x16",
+        "palette": 5,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "lierenfang",
+        "size": "16x7x16",
+        "palette": 45,
+        "stateful": 31,
+        "block_entities": 13,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "luanzanggang",
+        "size": "16x8x16",
+        "palette": 23,
+        "stateful": 12,
+        "block_entities": 7,
+        "spawners": 3,
+        "banners": 4,
+        "entities": 0
+      },
+      {
+        "name": "naiheqiao_1",
+        "size": "16x14x16",
+        "palette": 14,
+        "stateful": 5,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "naiheqiao_2",
+        "size": "16x14x16",
+        "palette": 15,
+        "stateful": 5,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "naiheqiao_3",
+        "size": "16x14x16",
+        "palette": 15,
+        "stateful": 5,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "naiheqiao_4",
+        "size": "16x14x16",
+        "palette": 15,
+        "stateful": 5,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "nongyuantianju",
+        "size": "16x11x16",
+        "palette": 44,
+        "stateful": 38,
+        "block_entities": 8,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "nupufang",
+        "size": "16x13x16",
+        "palette": 55,
+        "stateful": 46,
+        "block_entities": 12,
+        "spawners": 2,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "p_taoshu_0",
+        "size": "16x14x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "p_taoshu_1",
+        "size": "16x15x16",
+        "palette": 6,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "p_taoshu_2",
+        "size": "16x13x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "p_taoshu_3",
+        "size": "16x12x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "p_taoshu_4",
+        "size": "16x13x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "pomiao_0",
+        "size": "16x21x16",
+        "palette": 48,
+        "stateful": 34,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "pomiao_1",
+        "size": "16x21x16",
+        "palette": 48,
+        "stateful": 33,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "pomiao_2",
+        "size": "16x21x16",
+        "palette": 51,
+        "stateful": 37,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "pomiao_3",
+        "size": "16x21x16",
+        "palette": 58,
+        "stateful": 44,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "posuihundeng0",
+        "size": "16x10x16",
+        "palette": 12,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "posuihundeng1",
+        "size": "16x10x16",
+        "palette": 13,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "posuihundeng2",
+        "size": "16x10x16",
+        "palette": 13,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "posuihundeng3",
+        "size": "16x10x16",
+        "palette": 12,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "posuihundeng4",
+        "size": "16x10x16",
+        "palette": 12,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "posuihundeng5",
+        "size": "16x10x16",
+        "palette": 13,
+        "stateful": 3,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "r_taoshu_0",
+        "size": "16x14x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "r_taoshu_1",
+        "size": "16x15x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "r_taoshu_2",
+        "size": "16x13x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "r_taoshu_3",
+        "size": "16x12x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "r_taoshu_4",
+        "size": "16x13x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "shanzaiqianxian",
+        "size": "16x27x16",
+        "palette": 55,
+        "stateful": 48,
+        "block_entities": 38,
+        "spawners": 2,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "shu_0",
+        "size": "16x21x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "shu_1",
+        "size": "16x15x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "shu_2",
+        "size": "16x22x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "shu_3",
+        "size": "16x22x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "shu_4",
+        "size": "16x21x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "suihunlong",
+        "size": "16x19x16",
+        "palette": 23,
+        "stateful": 11,
+        "block_entities": 2,
+        "spawners": 2,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "tielian_0",
+        "size": "16x230x16",
+        "palette": 2,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "tielian_1",
+        "size": "16x221x16",
+        "palette": 2,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "tielian_2",
+        "size": "16x233x16",
+        "palette": 2,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "tielian_3",
+        "size": "16x224x16",
+        "palette": 2,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "tielian_4",
+        "size": "16x218x16",
+        "palette": 2,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "touliezhe",
+        "size": "16x12x16",
+        "palette": 90,
+        "stateful": 73,
+        "block_entities": 30,
+        "spawners": 2,
+        "banners": 14,
+        "entities": 0
+      },
+      {
+        "name": "w_taoshu_0",
+        "size": "16x14x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "w_taoshu_1",
+        "size": "16x15x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "w_taoshu_2",
+        "size": "16x13x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "w_taoshu_3",
+        "size": "16x12x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "w_taoshu_4",
+        "size": "16x13x16",
+        "palette": 5,
+        "stateful": 0,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_0",
+        "size": "16x14x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_1",
+        "size": "16x12x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_10",
+        "size": "16x15x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_2",
+        "size": "16x15x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_3",
+        "size": "16x15x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_4",
+        "size": "16x11x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_5",
+        "size": "16x12x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_6",
+        "size": "16x16x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_7",
+        "size": "16x17x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_8",
+        "size": "16x15x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xiaoshu_9",
+        "size": "16x17x16",
+        "palette": 2,
+        "stateful": 2,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xuankongjian_0",
+        "size": "16x35x16",
+        "palette": 17,
+        "stateful": 13,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xuankongjian_1",
+        "size": "16x38x16",
+        "palette": 14,
+        "stateful": 11,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "xuankongjian_2",
+        "size": "16x36x16",
+        "palette": 17,
+        "stateful": 13,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "yezhuchaoxue",
+        "size": "16x10x16",
+        "palette": 14,
+        "stateful": 11,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 0
+      },
+      {
+        "name": "zhenhunbei",
+        "size": "16x17x16",
+        "palette": 42,
+        "stateful": 29,
+        "block_entities": 0,
+        "spawners": 0,
+        "banners": 0,
+        "entities": 1
+      },
+      {
+        "name": "zhongkuijitan_1",
+        "size": "16x28x16",
+        "palette": 24,
+        "stateful": 12,
+        "block_entities": 4,
+        "spawners": 0,
+        "banners": 4,
+        "entities": 0
+      },
+      {
+        "name": "zhongkuijitan_2",
+        "size": "16x28x16",
+        "palette": 23,
+        "stateful": 12,
+        "block_entities": 4,
+        "spawners": 0,
+        "banners": 4,
+        "entities": 0
+      },
+      {
+        "name": "zhongkuijitan_3",
+        "size": "16x28x16",
+        "palette": 23,
+        "stateful": 12,
+        "block_entities": 4,
+        "spawners": 0,
+        "banners": 4,
+        "entities": 0
+      },
+      {
+        "name": "zhongkuijitan_4",
+        "size": "16x28x16",
+        "palette": 23,
+        "stateful": 12,
+        "block_entities": 4,
+        "spawners": 0,
+        "banners": 4,
+        "entities": 0
+      }
+    ]
+  },
+  "translations": {
+    "total_keys": 763,
+    "missing_count": 0,
+    "missing": []
+  },
+  "assets_and_systems": {
+    "png_textures": 841,
+    "ogg_sounds": 27,
+    "item_geo_models": 34,
+    "entity_geo_models": 87,
+    "entity_animation_files": 74,
+    "particle_profiles": 41,
+    "dimension_fog_profiles": 10,
+    "overworld_feature_block_ids_checked": [],
+    "overworld_feature_missing_blocks": [],
+    "boss_animation_clips": {
+      "zhongkui": [
+        "animation.zhongkui.attack1",
+        "animation.zhongkui.attack2",
+        "animation.zhongkui.attack3",
+        "animation.zhongkui.attack4",
+        "animation.zhongkui.general",
+        "animation.zhongkui.hunshou",
+        "animation.zhongkui.look_at_target",
+        "animation.zhongkui.move"
+      ],
+      "zhongkui_s": [
+        "animation.zhongkui.attack1",
+        "animation.zhongkui.attack2",
+        "animation.zhongkui.attack3",
+        "animation.zhongkui.attack4",
+        "animation.zhongkui.general",
+        "animation.zhongkui.hunshou",
+        "animation.zhongkui.look_at_target",
+        "animation.zhongkui.move"
+      ],
+      "drought_demon": [
+        "animation.drought_demon.attack1",
+        "animation.drought_demon.attack2",
+        "animation.drought_demon.general",
+        "animation.drought_demon.hunshou",
+        "animation.drought_demon.look_at_target"
+      ]
+    }
+  }
+}

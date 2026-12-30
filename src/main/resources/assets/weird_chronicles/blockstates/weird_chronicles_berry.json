@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "weird_chronicles:block/weird_chronicles_berry"
+    },
+    "facing=east": {
+      "model": "weird_chronicles:block/weird_chronicles_berry",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "weird_chronicles:block/weird_chronicles_berry",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "weird_chronicles:block/weird_chronicles_berry",
+      "y": 270
+    }
+  }
+}

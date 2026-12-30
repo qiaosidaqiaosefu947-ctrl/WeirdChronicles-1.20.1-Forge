@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "weird_chronicles:wrong_soul_fruit",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "weird_chronicles:ethereal_fruit",
+          "weight": 25
+        },
+        {
+          "type": "minecraft:item",
+          "name": "weird_chronicles:talisman_soul_damage",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "weird_chronicles:talisman_soul_suppress",
+          "weight": 9
+        },
+        {
+          "type": "minecraft:item",
+          "name": "weird_chronicles:talisman_soul_annihilate",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xxx",
+    "xox",
+    " o "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:rebirth"
+    },
+    "o": {
+      "item": "weird_chronicles:yama_token"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:rebirth_helmet",
+    "count": 1
+  }
+}

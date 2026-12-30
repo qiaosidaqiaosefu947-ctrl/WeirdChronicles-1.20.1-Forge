@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "weird_chronicles:block/gloomy_grass_top",
+    "bottom": "weird_chronicles:block/gloomy_dirt",
+    "side": "weird_chronicles:block/gloomy_grass_side"
+  }
+}

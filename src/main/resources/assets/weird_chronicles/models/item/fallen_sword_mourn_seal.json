@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "weird_chronicles:item/fallen_sword_mourn_seal"
+  }
+}

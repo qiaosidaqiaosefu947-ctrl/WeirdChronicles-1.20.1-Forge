@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " o ",
+    "oxo",
+    " o "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:item_chip_1"
+    },
+    "o": {
+      "item": "weird_chronicles:item_core_1"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:karma",
+    "count": 1
+  }
+}

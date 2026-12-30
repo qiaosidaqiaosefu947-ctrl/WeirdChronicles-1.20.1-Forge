@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "weird_chronicles:locust_log",
+    "weird_chronicles:locust_plank",
+    "weird_chronicles:tombstone_wood",
+    "weird_chronicles:weird_chronicles_bamboo_bench",
+    "weird_chronicles:weird_chronicles_increase_table",
+    "weird_chronicles:weird_chronicles_peach_bench",
+    "weird_chronicles:weird_chronicles_peach_log",
+    "weird_chronicles:weird_chronicles_peach_plank",
+    "weird_chronicles:weird_chronicles_peach_screen_0",
+    "weird_chronicles:weird_chronicles_peach_screen_1",
+    "weird_chronicles:weird_chronicles_peach_screen_2",
+    "weird_chronicles:weird_chronicles_peach_table",
+    "weird_chronicles:zombie_coffin"
+  ]
+}

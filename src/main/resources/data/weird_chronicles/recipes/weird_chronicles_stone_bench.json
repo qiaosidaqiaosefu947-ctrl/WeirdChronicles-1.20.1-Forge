@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xx ",
+    "xx "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:gravel"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:weird_chronicles_stone_bench",
+    "count": 1
+  }
+}

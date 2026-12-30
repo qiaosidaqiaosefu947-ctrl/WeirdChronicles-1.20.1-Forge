@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "weird_chronicles:overworld_berry",
+    "weird_chronicles:overworld_gravel"
+  ],
+  "step": "vegetal_decoration"
+}

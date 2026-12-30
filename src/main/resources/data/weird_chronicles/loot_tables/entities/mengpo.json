@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "weird_chronicles:chapter_dim9",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

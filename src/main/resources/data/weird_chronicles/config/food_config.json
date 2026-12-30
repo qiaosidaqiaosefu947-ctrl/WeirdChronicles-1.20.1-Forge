@@ -1,0 +1,164 @@
+{
+  "weird_chronicles:beast_meat_raw": {
+    "health": 0.05
+  },
+  "weird_chronicles:beast_meat_cooked": {
+    "health": 0.2
+  },
+  "weird_chronicles:quality_beast_meat_raw": {
+    "health": 0.05
+  },
+  "weird_chronicles:quality_beast_meat_cooked": {
+    "health": 0.5
+  },
+  "weird_chronicles:prickly_berry": {
+    "health": 0.05
+  },
+  "weird_chronicles:strawberry": {
+    "health": 0.1
+  },
+  "weird_chronicles:peach": {
+    "health": 0.2
+  },
+  "weird_chronicles:liquor": {
+    "effect": {
+      "nausea": [
+        60,
+        0,
+        true
+      ],
+      "strength": [
+        60,
+        1,
+        true
+      ]
+    }
+  },
+  "weird_chronicles:hangover_pill": {
+    "remove_effect": [
+      "nausea",
+      "strength"
+    ]
+  },
+  "weird_chronicles:antidote": {
+    "remove_effect": [
+      "poison"
+    ]
+  },
+  "weird_chronicles:seal_demon_scroll": {
+    "clean_data": [
+      "weird_chronicles:dim4"
+    ],
+    "message": "> §7封魔之塔进度已重置."
+  },
+  "weird_chronicles:dumpling": {
+    "effect": {
+      "weird_chronicles:dumpling": [
+        30,
+        0,
+        false
+      ]
+    },
+    "attr_duration": 30,
+    "attr": {
+      "regain": 1,
+      "crit": 5
+    }
+  },
+  "weird_chronicles:wrong_soul_fruit": {
+    "effect": {
+      "weird_chronicles:immunity_miasma": [
+        120,
+        0,
+        false
+      ]
+    }
+  },
+  "weird_chronicles:ethereal_fruit": {
+    "health": 0.1
+  },
+  "weird_chronicles:rotten_meat": {
+    "effect": {
+      "wither": [
+        10,
+        0,
+        true
+      ],
+      "strength": [
+        30,
+        1,
+        true
+      ]
+    }
+  },
+  "weird_chronicles:chapter_dim0": {
+    "dimension": {
+      "name": "野猪林",
+      "type": "dim0",
+      "point": 20
+    }
+  },
+  "weird_chronicles:chapter_dim1": {
+    "dimension": {
+      "name": "景阳冈",
+      "type": "dim0",
+      "point": 50
+    }
+  },
+  "weird_chronicles:chapter_dim2": {
+    "dimension": {
+      "name": "桃花岛",
+      "type": "dim1",
+      "point": 50
+    }
+  },
+  "weird_chronicles:chapter_dim3": {
+    "dimension": {
+      "name": "剑冢",
+      "type": "dim1",
+      "point": 60
+    }
+  },
+  "weird_chronicles:chapter_dim4": {
+    "dimension": {
+      "name": "封魔",
+      "type": "dim2",
+      "point": 100
+    }
+  },
+  "weird_chronicles:chapter_dim5": {
+    "dimension": {
+      "name": "鬼火之森",
+      "type": "dim0",
+      "point": 150
+    }
+  },
+  "weird_chronicles:chapter_dim6": {
+    "dimension": {
+      "name": "寂静平原",
+      "type": "dim0",
+      "point": 150
+    }
+  },
+  "weird_chronicles:chapter_dim7": {
+    "dimension": {
+      "name": "酆都废墟",
+      "type": "dim1",
+      "point": 300
+    }
+  },
+  "weird_chronicles:chapter_dim8": {
+    "dimension": {
+      "name": "奈何桥畔",
+      "type": "dim1",
+      "point": 300
+    }
+  },
+  "weird_chronicles:chapter_dim9": {
+    "dimension": {
+      "name": "阴曹地府",
+      "type": "dim2",
+      "point": 800
+    }
+  }
+}

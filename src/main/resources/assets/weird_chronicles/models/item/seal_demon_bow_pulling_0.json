@@ -1,0 +1,6 @@
+{
+  "parent": "item/bow",
+  "textures": {
+    "layer0": "weird_chronicles:item/seal_demon_bow_pulling_0"
+  }
+}

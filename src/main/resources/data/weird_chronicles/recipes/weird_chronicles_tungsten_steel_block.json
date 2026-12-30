@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:tungsten_steel_ingot"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:weird_chronicles_tungsten_steel_block",
+    "count": 1
+  }
+}

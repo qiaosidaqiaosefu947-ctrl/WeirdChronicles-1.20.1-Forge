@@ -1,0 +1,11 @@
+{
+  "type": "weird_chronicles:peach_island",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "weird_chronicles:peach_island",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "weird_chronicles:peach_island"
+    }
+  }
+}

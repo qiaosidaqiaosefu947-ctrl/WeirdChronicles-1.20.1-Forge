@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "x x",
+    "x x"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:seal_demon_stone"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:seal_demon_boots",
+    "count": 1
+  }
+}

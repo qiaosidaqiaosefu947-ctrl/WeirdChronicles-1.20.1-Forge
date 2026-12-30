@@ -1,0 +1,66 @@
+{
+  "weird_chronicles:stone_ring_sword": {
+    "shield": 10,
+    "regain": 5
+  },
+  "weird_chronicles:tungsten_steel_sword": {
+    "crit": 6
+  },
+  "weird_chronicles:tungsten_steel_bow": {
+    "crit": 4
+  },
+  "weird_chronicles:heroic_sword": {
+    "crit": 7
+  },
+  "weird_chronicles:heroic_bow": {
+    "crit": 5
+  },
+  "weird_chronicles:black_iron_sword": {
+    "crit": 8
+  },
+  "weird_chronicles:black_iron_bow": {
+    "crit": 6
+  },
+  "weird_chronicles:seal_demon_sword": {
+    "crit": 10
+  },
+  "weird_chronicles:seal_demon_bow": {
+    "crit": 8
+  },
+  "weird_chronicles:wrong_soul_sword": {
+    "crit": 10
+  },
+  "weird_chronicles:wrong_soul_bow": {
+    "crit": 8
+  },
+  "weird_chronicles:rebirth_sword": {
+    "crit": 10
+  },
+  "weird_chronicles:rebirth_bow": {
+    "crit": 8
+  },
+  "weird_chronicles:song_sword": {
+    "shield": 5,
+    "crit": 10
+  },
+  "weird_chronicles:peach_fairy_sword": {
+    "shield": 10,
+    "regain": 1
+  },
+  "weird_chronicles:chain_iron_sword": {
+    "shield": 20,
+    "bloodsuck": 5
+  },
+  "weird_chronicles:meteorite_wither_sword": {
+    "shield": 40
+  },
+  "weird_chronicles:drought_demon_sword": {
+    "bloodsuck": 5
+  },
+  "weird_chronicles:disaster_fox_sword": {
+    "bloodsuck": 5
+  },
+  "weird_chronicles:zhongkui_sword": {
+    "crit": 15
+  }
+}

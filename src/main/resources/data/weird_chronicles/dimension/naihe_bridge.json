@@ -1,0 +1,11 @@
+{
+  "type": "weird_chronicles:naihe_bridge",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "weird_chronicles:naihe_bridge",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "weird_chronicles:naihe_bridge"
+    }
+  }
+}

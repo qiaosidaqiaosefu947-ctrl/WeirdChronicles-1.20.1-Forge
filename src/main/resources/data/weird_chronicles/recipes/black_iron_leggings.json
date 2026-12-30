@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xxx",
+    "x x",
+    "x x"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:black_iron_ingot"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:black_iron_leggings",
+    "count": 1
+  }
+}

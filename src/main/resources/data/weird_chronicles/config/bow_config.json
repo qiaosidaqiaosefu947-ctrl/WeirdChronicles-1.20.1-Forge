@@ -1,0 +1,51 @@
+{
+  "weird_chronicles:hunter_bow": {
+    "ammo": "weird_chronicles:hunter_arrow",
+    "damage": [
+      2,
+      7
+    ]
+  },
+  "weird_chronicles:tungsten_steel_bow": {
+    "ammo": "weird_chronicles:tungsten_steel_arrow",
+    "damage": [
+      4,
+      9
+    ]
+  },
+  "weird_chronicles:heroic_bow": {
+    "ammo": "weird_chronicles:heroic_arrow",
+    "damage": [
+      7,
+      12
+    ]
+  },
+  "weird_chronicles:black_iron_bow": {
+    "ammo": "weird_chronicles:black_iron_arrow",
+    "damage": [
+      11,
+      16
+    ]
+  },
+  "weird_chronicles:seal_demon_bow": {
+    "ammo": "weird_chronicles:seal_demon_arrow",
+    "damage": [
+      12,
+      20
+    ]
+  },
+  "weird_chronicles:wrong_soul_bow": {
+    "ammo": "weird_chronicles:wrong_soul_arrow",
+    "damage": [
+      20,
+      35
+    ]
+  },
+  "weird_chronicles:rebirth_bow": {
+    "ammo": "weird_chronicles:rebirth_arrow",
+    "damage": [
+      30,
+      55
+    ]
+  }
+}

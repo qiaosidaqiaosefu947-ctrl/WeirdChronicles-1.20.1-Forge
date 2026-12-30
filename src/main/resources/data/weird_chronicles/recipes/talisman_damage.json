@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:paper_yellow"
+    },
+    {
+      "item": "weird_chronicles:cinnabar"
+    },
+    {
+      "item": "minecraft:flint"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:talisman_damage",
+    "count": 2
+  }
+}

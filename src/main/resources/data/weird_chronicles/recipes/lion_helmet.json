@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xox",
+    "xox",
+    "xxx"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:nianshow_hides"
+    },
+    "o": {
+      "item": "weird_chronicles:nianshow_horn"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:lion_helmet",
+    "count": 1
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "texture_height": 64,
+        "visible_bounds_offset": [
+          0,
+          1,
+          0
+        ],
+        "texture_width": 64,
+        "visible_bounds_width": 7,
+        "identifier": "geometry.weird_chronicles_disaster_fox_sword",
+        "visible_bounds_height": 4
+      },
+      "bones": [
+        {
+          "pivot": [
+            6.0,
+            -15.0,
+            -1.0
+          ],
+          "rotation": [
+            -90,
+            0,
+            0
+          ],
+          "name": "item"
+        },
+        {
+          "pivot": [
+            0.0,
+            -16.5,
+            -15.0
+          ],
+          "rotation": [
+            47.5,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.5,
+                -30.0,
+                -16.0
+              ],
+              "uv": [
+                6,
+                0
+              ],
+              "size": [
+                1,
+                15,
+                2
+              ]
+            },
+            {
+              "origin": [
+                -1.2,
+                -17.0,
+                -15.5
+              ],
+              "uv": [
+                10,
+                0
+              ],
+              "size": [
+                2,
+                1,
+                1
+              ]
+            }
+          ],
+          "name": "bone2",
+          "parent": "item"
+        },
+        {
+          "pivot": [
+            -0.5,
+            -16.5,
+            -15.0
+          ],
+          "rotation": [
+            -45,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.0,
+                -30.0,
+                -16.0
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "size": [
+                1,
+                15,
+                2
+              ]
+            }
+          ],
+          "name": "bone4",
+          "parent": "item"
+        },
+        {
+          "pivot": [
+            0.5,
+            -32.0,
+            -16.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.1,
+                -32.0,
+                -25.2
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "size": [
+                0,
+                13,
+                20
+              ]
+            }
+          ],
+          "name": "bb_main",
+          "parent": "item"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xxx",
+    "xox",
+    "xxx"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:item_chip_0"
+    },
+    "o": {
+      "item": "minecraft:cobblestone"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:stone_ring_0",
+    "count": 1
+  }
+}

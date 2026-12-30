@@ -1,0 +1,9 @@
+{
+  "type": "weird_chronicles:nbt_structure",
+  "config": {
+    "structure": "weird_chronicles:gufen1",
+    "y_offset": -9,
+    "allow_water": false,
+    "fixed_y": -9999
+  }
+}

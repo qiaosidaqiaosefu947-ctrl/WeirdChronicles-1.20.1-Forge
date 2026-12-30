@@ -1,0 +1,17 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_forest",
+  "features": [
+    "weird_chronicles:overworld_w_taoshu_0",
+    "weird_chronicles:overworld_p_taoshu_0",
+    "weird_chronicles:overworld_w_taoshu_1",
+    "weird_chronicles:overworld_p_taoshu_1",
+    "weird_chronicles:overworld_w_taoshu_2",
+    "weird_chronicles:overworld_p_taoshu_2",
+    "weird_chronicles:overworld_w_taoshu_3",
+    "weird_chronicles:overworld_p_taoshu_3",
+    "weird_chronicles:overworld_w_taoshu_4",
+    "weird_chronicles:overworld_p_taoshu_4"
+  ],
+  "step": "vegetal_decoration"
+}

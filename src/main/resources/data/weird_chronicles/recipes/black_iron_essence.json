@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " o ",
+    "oxo",
+    " o "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:black_iron_ingot"
+    },
+    "o": {
+      "item": "weird_chronicles:item_core_0"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:black_iron_essence",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "weird_chronicles:block/tombstone_wood"
+    },
+    "facing=east": {
+      "model": "weird_chronicles:block/tombstone_wood",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "weird_chronicles:block/tombstone_wood",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "weird_chronicles:block/tombstone_wood",
+      "y": 270
+    }
+  }
+}

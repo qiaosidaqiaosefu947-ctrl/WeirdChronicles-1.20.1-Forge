@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "uxu",
+    "xox",
+    " x "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:item_chip_0"
+    },
+    "u": {
+      "item": "weird_chronicles:quality_bone"
+    },
+    "o": {
+      "item": "weird_chronicles:item_core_0"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:revolt_heart",
+    "count": 1
+  }
+}

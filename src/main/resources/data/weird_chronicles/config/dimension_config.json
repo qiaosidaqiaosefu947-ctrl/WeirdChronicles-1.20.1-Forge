@@ -1,0 +1,336 @@
+{
+  "源界": {
+    "id": 0,
+    "desc": "§7神弃之地,因为上古时期的绝地天通事件,灵炁逐渐减少至无.§r月圆和黑月之时源界似乎都有一些不一样.",
+    "feature": [
+      [
+        "weird_chronicles:pomiao_0",
+        "§a破庙 (商店)§r"
+      ]
+    ]
+  },
+  "野猪林": {
+    "id": 168704030,
+    "sky_color": [
+      0.219,
+      0.686,
+      0.682,
+      1
+    ],
+    "sky_textures": [
+      "weird_chronicles:textures/environment/sky/0/0.png",
+      "weird_chronicles:textures/environment/sky/0/1.png",
+      "weird_chronicles:textures/environment/sky/0/2.png",
+      "weird_chronicles:textures/environment/sky/0/3.png",
+      "weird_chronicles:textures/environment/sky/0/4.png",
+      "weird_chronicles:textures/environment/sky/0/5.png"
+    ],
+    "desc": "§7北宋末年,封城北野猪泛滥,有猎人在野猪中发现一头如山大的野猪.§r据说把猎人手中的美味的诱饵放到特定的地方就能引诱出这头巨兽.",
+    "feature": [
+      [
+        "weird_chronicles:lierenfang",
+        "§a猎人小屋 (商店)§r"
+      ],
+      [
+        "weird_chronicles:touliezhe",
+        "§e偷猎者小屋 (敌对)§r"
+      ],
+      [
+        "weird_chronicles:yezhuchaoxue",
+        "§c野猪巢穴 (敌对)§r"
+      ]
+    ]
+  },
+  "景阳冈": {
+    "id": 169126609,
+    "sky_color": [
+      0.686,
+      0.58,
+      0.219,
+      1
+    ],
+    "sky_textures": [
+      "weird_chronicles:textures/environment/sky/0/0.png",
+      "weird_chronicles:textures/environment/sky/0/1.png",
+      "weird_chronicles:textures/environment/sky/0/2.png",
+      "weird_chronicles:textures/environment/sky/0/3.png",
+      "weird_chronicles:textures/environment/sky/0/4.png",
+      "weird_chronicles:textures/environment/sky/0/5.png"
+    ],
+    "desc": "§7景阳冈上传闻有吊睛白额大虫袭击路人,据说有一位勇士已经前往降伏.§r曾有人在巨石上发现一枚破碗碎片和几条衣服上的碎布.",
+    "feature": [
+      [
+        "weird_chronicles:jiuguan",
+        "§a酒馆 (商店)§r"
+      ],
+      [
+        "weird_chronicles:shanzaiqianxian",
+        "§e山寨前哨 (敌对)§r"
+      ],
+      [
+        "weird_chronicles:jushi",
+        "§c巨石 (敌对)§r"
+      ]
+    ]
+  },
+  "桃花岛": {
+    "id": 1551336042,
+    "fog_color": [
+      0.46,
+      0.47,
+      0.67,
+      0.1
+    ],
+    "sky_color": [
+      1,
+      0,
+      0.662,
+      0.792
+    ],
+    "sky_textures": [
+      "weird_chronicles:textures/environment/sky/0/0.png",
+      "weird_chronicles:textures/environment/sky/0/1.png",
+      "weird_chronicles:textures/environment/sky/0/2.png",
+      "weird_chronicles:textures/environment/sky/0/3.png",
+      "weird_chronicles:textures/environment/sky/0/4.png",
+      "weird_chronicles:textures/environment/sky/0/5.png"
+    ],
+    "desc": "§7岛上常年盛开着各色的桃花,拥有极其美丽的景色却没有一位游人敢于踏入.§r传闻岛上有一颗巨大的桃树,桃树内蕴藏着一颗绝世珍宝.",
+    "feature": [
+      [
+        "weird_chronicles:nongyuantianju",
+        "§a农园田居 (商店)§r"
+      ],
+      [
+        "weird_chronicles:nupufang",
+        "§e奴仆小屋 (敌对)§r"
+      ],
+      [
+        "weird_chronicles:juxingtaoshu_0",
+        "§c巨型桃树 (敌对)§r"
+      ]
+    ]
+  },
+  "剑冢": {
+    "id": 174387273,
+    "fog_color": [
+      0.7,
+      0.255,
+      0.165,
+      0.5
+    ],
+    "sky_color": [
+      0.8,
+      0.43,
+      0.219,
+      1
+    ],
+    "sky_textures": [
+      "weird_chronicles:textures/environment/sky/0/0.png",
+      "weird_chronicles:textures/environment/sky/0/1.png",
+      "weird_chronicles:textures/environment/sky/0/2.png",
+      "weird_chronicles:textures/environment/sky/0/3.png",
+      "weird_chronicles:textures/environment/sky/0/4.png",
+      "weird_chronicles:textures/environment/sky/0/5.png"
+    ],
+    "desc": "§7陡峭的断壁,耸立着巨大的剑骸,曾有剑道大能在此决斗,剑碎长空.§r强烈的剑意似乎孕育了什么不得了的生灵.",
+    "feature": [
+      [
+        "weird_chronicles:jiange_0",
+        "§a剑阁 (商店)§r"
+      ],
+      [
+        "weird_chronicles:fengjiantai",
+        "§c封剑台 (敌对)§r"
+      ]
+    ]
+  },
+  "封魔": {
+    "id": 182807940,
+    "spawn_pos": [
+      32,
+      5,
+      32
+    ],
+    "fog_color": [
+      1,
+      0,
+      0,
+      0.5
+    ],
+    "sky_color": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "sky_textures": [
+      "weird_chronicles:textures/environment/sky/0/0.png",
+      "weird_chronicles:textures/environment/sky/0/1.png",
+      "weird_chronicles:textures/environment/sky/0/2.png",
+      "weird_chronicles:textures/environment/sky/0/3.png",
+      "weird_chronicles:textures/environment/sky/0/4.png",
+      "weird_chronicles:textures/environment/sky/0/5.png"
+    ],
+    "desc": "贯穿天地的高塔,联通数个世界,关押着超出位面力量的生物.§c做好准备再来吧!"
+  },
+  "鬼火之森": {
+    "id": 696058471,
+    "fog_color": [
+      0.122,
+      0.153,
+      0.122,
+      0.15
+    ],
+    "fog_length": [
+      5,
+      128
+    ],
+    "sky_color": [
+      0,
+      1,
+      0,
+      0.5
+    ],
+    "sky_textures": [
+      "weird_chronicles:textures/environment/sky/1/0.png",
+      "weird_chronicles:textures/environment/sky/1/1.png",
+      "weird_chronicles:textures/environment/sky/1/2.png",
+      "weird_chronicles:textures/environment/sky/1/3.png",
+      "weird_chronicles:textures/environment/sky/1/4.png",
+      "weird_chronicles:textures/environment/sky/1/5.png"
+    ],
+    "desc": "§7爷是来倒斗的,不是他妈的来耍杂技的!§r坟里什么都有.",
+    "feature": [
+      [
+        "weird_chronicles:zhenhunbei",
+        "§a镇魂碑 (商店)§r"
+      ],
+      [
+        "weird_chronicles:luanzanggang",
+        "§e乱葬岗 (敌对)§r"
+      ],
+      [
+        "weird_chronicles:gufen0",
+        "§c孤坟 (敌对)§r"
+      ],
+      [
+        "weird_chronicles:gufen1",
+        "§c孤坟 (敌对)§r"
+      ]
+    ]
+  },
+  "寂静平原": {
+    "id": 303327100,
+    "fog_color": [
+      0.122,
+      0.059,
+      0.153,
+      0.15
+    ],
+    "fog_length": [
+      5,
+      128
+    ],
+    "sky_color": [
+      0,
+      0.588,
+      1,
+      0.5
+    ],
+    "sky_textures": [
+      "weird_chronicles:textures/environment/sky/1/0.png",
+      "weird_chronicles:textures/environment/sky/1/1.png",
+      "weird_chronicles:textures/environment/sky/1/2.png",
+      "weird_chronicles:textures/environment/sky/1/3.png",
+      "weird_chronicles:textures/environment/sky/1/4.png",
+      "weird_chronicles:textures/environment/sky/1/5.png"
+    ],
+    "desc": "§7当六盏魂灯齐聚时,灾祸狐妖将会重现这世间!§r魂灯可不只是看看用的装饰品.",
+    "feature": [
+      [
+        "weird_chronicles:zhenhunbei",
+        "§a镇魂碑 (商店)§r"
+      ],
+      [
+        "weird_chronicles:suihunlong",
+        "§e碎魂笼 (敌对)§r"
+      ],
+      [
+        "weird_chronicles:huyaojitan",
+        "§c妖狐祭坛 (敌对)§r"
+      ]
+    ]
+  },
+  "酆都废墟": {
+    "id": 154185337,
+    "fog_color": [
+      0.086,
+      0.051,
+      0.176,
+      0.15
+    ],
+    "fog_length": [
+      5,
+      128
+    ],
+    "sky_color": [
+      1,
+      0.588,
+      0,
+      0.5
+    ],
+    "sky_textures": [
+      "weird_chronicles:textures/environment/sky/1/0.png",
+      "weird_chronicles:textures/environment/sky/1/1.png",
+      "weird_chronicles:textures/environment/sky/1/2.png",
+      "weird_chronicles:textures/environment/sky/1/3.png",
+      "weird_chronicles:textures/environment/sky/1/4.png",
+      "weird_chronicles:textures/environment/sky/1/5.png"
+    ],
+    "desc": "§7一符破万法,真正的敌人并非不可战胜!§r帮助别人的同时也是在帮助自己.",
+    "feature": [
+      [
+        "weird_chronicles:zhenhunbei",
+        "§a镇魂碑 (商店)§r"
+      ],
+      [
+        "weird_chronicles:zhongkuijitan_1",
+        "§c冥府祭坛 (敌对)§r"
+      ]
+    ]
+  },
+  "奈何桥畔": {
+    "id": 1238166703,
+    "spawn_pos": [
+      28,
+      70,
+      17
+    ],
+    "fog_color": [
+      0.122,
+      0.059,
+      0.153,
+      0.6
+    ],
+    "fog_length": [
+      5,
+      128
+    ],
+    "sky_color": [
+      1,
+      0,
+      0,
+      0.5
+    ],
+    "sky_textures": [
+      "weird_chronicles:textures/environment/sky/1/0.png",
+      "weird_chronicles:textures/environment/sky/1/1.png",
+      "weird_chronicles:textures/environment/sky/1/2.png",
+      "weird_chronicles:textures/environment/sky/1/3.png",
+      "weird_chronicles:textures/environment/sky/1/4.png",
+      "weird_chronicles:textures/environment/sky/1/5.png"
+    ],
+    "desc": "§7鬼魂踏上黄泉路,在彼岸花的指引下,过奈何桥,望乡台,再饮孟婆汤.§r脱去这肉体凡胎,战众神!"
+  }
+}

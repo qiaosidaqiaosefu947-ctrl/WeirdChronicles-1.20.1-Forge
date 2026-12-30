@@ -1,0 +1,289 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "bones": [
+        {
+          "pivot": [
+            0,
+            7,
+            0
+          ],
+          "name": "bone",
+          "locators": {
+            "hunshou": [
+              0,
+              10,
+              0
+            ]
+          }
+        },
+        {
+          "pivot": [
+            0,
+            13,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2,
+                11,
+                -2
+              ],
+              "pivot": [
+                0,
+                13,
+                0
+              ],
+              "rotation": [
+                63.659,
+                23.92746,
+                39.32269
+              ],
+              "uv": [
+                32,
+                12
+              ],
+              "size": [
+                4,
+                4,
+                4
+              ]
+            }
+          ],
+          "name": "bone5",
+          "parent": "bone"
+        },
+        {
+          "pivot": [
+            0,
+            7,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1,
+                6,
+                -1
+              ],
+              "pivot": [
+                0,
+                7,
+                0
+              ],
+              "rotation": [
+                26.67711,
+                -24.17861,
+                39.41467
+              ],
+              "uv": [
+                32,
+                20
+              ],
+              "size": [
+                2,
+                2,
+                2
+              ]
+            }
+          ],
+          "name": "bone2",
+          "parent": "bone"
+        },
+        {
+          "pivot": [
+            0,
+            12,
+            0
+          ],
+          "name": "bone6",
+          "parent": "bone"
+        },
+        {
+          "pivot": [
+            0,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                14,
+                1
+              ],
+              "pivot": [
+                6,
+                17,
+                1
+              ],
+              "rotation": [
+                0,
+                0,
+                -27.5
+              ],
+              "uv": [
+                0,
+                23
+              ],
+              "size": [
+                16,
+                7,
+                0
+              ]
+            },
+            {
+              "origin": [
+                5,
+                9.5,
+                0.5
+              ],
+              "uv": [
+                0,
+                8
+              ],
+              "size": [
+                18,
+                8,
+                0
+              ]
+            },
+            {
+              "origin": [
+                3,
+                5,
+                0
+              ],
+              "pivot": [
+                5,
+                7,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                35
+              ],
+              "uv": [
+                28,
+                30
+              ],
+              "size": [
+                14,
+                6,
+                0
+              ]
+            }
+          ],
+          "name": "bone3",
+          "parent": "bone6"
+        },
+        {
+          "pivot": [
+            0,
+            12,
+            0
+          ],
+          "name": "bone4",
+          "parent": "bone"
+        },
+        {
+          "pivot": [
+            0,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -20,
+                14,
+                1
+              ],
+              "uv": [
+                0,
+                23
+              ],
+              "mirror": true,
+              "pivot": [
+                -6,
+                17,
+                1
+              ],
+              "rotation": [
+                0,
+                0,
+                27.5
+              ],
+              "size": [
+                16,
+                7,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -23,
+                9.5,
+                0.5
+              ],
+              "uv": [
+                0,
+                8
+              ],
+              "mirror": true,
+              "size": [
+                18,
+                8,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -17,
+                5,
+                0
+              ],
+              "uv": [
+                28,
+                30
+              ],
+              "mirror": true,
+              "pivot": [
+                -5,
+                7,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -35
+              ],
+              "size": [
+                14,
+                6,
+                0
+              ]
+            }
+          ],
+          "name": "bone7",
+          "parent": "bone4"
+        }
+      ],
+      "description": {
+        "texture_height": 64,
+        "visible_bounds_offset": [
+          0,
+          1.25,
+          0
+        ],
+        "texture_width": 64,
+        "visible_bounds_width": 4,
+        "identifier": "geometry.bamboo_leaf_ghost",
+        "visible_bounds_height": 3.5
+      }
+    }
+  ]
+}

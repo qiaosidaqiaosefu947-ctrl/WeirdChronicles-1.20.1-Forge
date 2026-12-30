@@ -1,0 +1,58 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.2,
+  "effects": {
+    "sky_color": 3813664,
+    "fog_color": 9400610,
+    "water_color": 16762663,
+    "water_fog_color": 16762663,
+    "grass_color": 5854010,
+    "foliage_color": 5130545,
+    "particle": {
+      "options": {
+        "type": "minecraft:crimson_spore"
+      },
+      "probability": 0.025
+    }
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "weird_chronicles:dim_reed",
+      "weird_chronicles:dim_reed_tall",
+      "weird_chronicles:dim_ghost_grass",
+      "weird_chronicles:dim_wrong_soul_grass",
+      "weird_chronicles:dim_wrong_soul_flower",
+      "weird_chronicles:dim_wrong_soul_ore",
+      "weird_chronicles:dim_dark_soul_ore",
+      "weird_chronicles:dim_silent_huaishu0",
+      "weird_chronicles:dim_silent_huaishu1",
+      "weird_chronicles:dim_silent_huaishu2",
+      "weird_chronicles:dim_silent_huaishu3",
+      "weird_chronicles:dim_silent_gufen0",
+      "weird_chronicles:dim_silent_gufen1",
+      "weird_chronicles:dim_silent_zhenhunbei",
+      "weird_chronicles:dim_silent_suihunlong",
+      "weird_chronicles:dim_silent_huyaojitan",
+      "weird_chronicles:dim_silent_posuihundeng0",
+      "weird_chronicles:dim_silent_posuihundeng1",
+      "weird_chronicles:dim_silent_posuihundeng2",
+      "weird_chronicles:dim_silent_posuihundeng3",
+      "weird_chronicles:dim_silent_posuihundeng4",
+      "weird_chronicles:dim_silent_posuihundeng5"
+    ],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

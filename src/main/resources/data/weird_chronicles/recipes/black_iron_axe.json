@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "oo ",
+    "oux",
+    " u "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:quality_hides"
+    },
+    "u": {
+      "item": "weird_chronicles:millennium_peach_wood"
+    },
+    "o": {
+      "item": "weird_chronicles:black_iron_ingot"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:black_iron_axe",
+    "count": 1
+  }
+}

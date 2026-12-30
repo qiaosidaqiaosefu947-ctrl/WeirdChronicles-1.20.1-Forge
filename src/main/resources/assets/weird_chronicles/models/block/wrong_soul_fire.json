@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/cube",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "north": "weird_chronicles:block/wrong_soul_fire_0",
+    "south": "weird_chronicles:block/wrong_soul_fire_0",
+    "east": "weird_chronicles:block/wrong_soul_fire_0",
+    "west": "weird_chronicles:block/wrong_soul_fire_0",
+    "up": "weird_chronicles:block/wrong_soul_fire_0",
+    "down": "weird_chronicles:block/wrong_soul_fire_1",
+    "particle": "weird_chronicles:block/wrong_soul_fire_0"
+  }
+}

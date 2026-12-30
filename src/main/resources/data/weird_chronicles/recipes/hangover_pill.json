@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:strawberry"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:hangover_pill",
+    "count": 1
+  }
+}

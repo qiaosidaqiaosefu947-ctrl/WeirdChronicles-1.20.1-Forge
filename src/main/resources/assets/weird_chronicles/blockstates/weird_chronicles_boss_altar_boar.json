@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "weird_chronicles:block/weird_chronicles_boss_altar_boar"
+    },
+    "facing=east": {
+      "model": "weird_chronicles:block/weird_chronicles_boss_altar_boar",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "weird_chronicles:block/weird_chronicles_boss_altar_boar",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "weird_chronicles:block/weird_chronicles_boss_altar_boar",
+      "y": 270
+    }
+  }
+}

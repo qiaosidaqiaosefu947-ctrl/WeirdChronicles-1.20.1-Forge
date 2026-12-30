@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "weird_chronicles:block/weird_chronicles_peach_table"
+    },
+    "facing=east": {
+      "model": "weird_chronicles:block/weird_chronicles_peach_table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "weird_chronicles:block/weird_chronicles_peach_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "weird_chronicles:block/weird_chronicles_peach_table",
+      "y": 270
+    }
+  }
+}

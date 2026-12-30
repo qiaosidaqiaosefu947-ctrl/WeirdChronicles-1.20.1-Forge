@@ -1,0 +1,6 @@
+{
+  "parent": "item/bow",
+  "textures": {
+    "layer0": "weird_chronicles:item/black_iron_bow_pulling_0"
+  }
+}

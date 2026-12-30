@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xxx",
+    "ouo",
+    "xxx"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:weird_chronicles_peach_plank"
+    },
+    "u": {
+      "item": "minecraft:torch"
+    },
+    "o": {
+      "item": "weird_chronicles:paper_red"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:weird_chronicles_red_lantern",
+    "count": 1
+  }
+}

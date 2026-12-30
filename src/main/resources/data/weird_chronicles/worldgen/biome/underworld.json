@@ -1,0 +1,42 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.4,
+  "downfall": 0.3,
+  "effects": {
+    "sky_color": 1902866,
+    "fog_color": 5050402,
+    "water_color": 8853303,
+    "water_fog_color": 8853303,
+    "grass_color": 4071984,
+    "foliage_color": 4071984,
+    "particle": {
+      "options": {
+        "type": "minecraft:ash"
+      },
+      "probability": 0.03
+    }
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "weird_chronicles:dim_reed",
+      "weird_chronicles:dim_ghost_grass",
+      "weird_chronicles:dim_wrong_soul_grass",
+      "weird_chronicles:dim_higan_flower",
+      "weird_chronicles:dim_wrong_soul_ore",
+      "weird_chronicles:dim_rebirth_ore"
+    ],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

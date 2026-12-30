@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  o",
+    "xo ",
+    "ux "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:wrong_soul"
+    },
+    "u": {
+      "item": "minecraft:stick"
+    },
+    "o": {
+      "item": "weird_chronicles:dead_soul_bell"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:wrong_soul_sword",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " xo",
+    "x o",
+    " xo"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:tungsten_steel_ingot"
+    },
+    "o": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:tungsten_steel_bow",
+    "count": 1
+  }
+}

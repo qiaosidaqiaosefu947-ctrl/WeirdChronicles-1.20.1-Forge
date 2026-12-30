@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:demon_sword_chip"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:demon_sword_blade",
+    "count": 1
+  }
+}

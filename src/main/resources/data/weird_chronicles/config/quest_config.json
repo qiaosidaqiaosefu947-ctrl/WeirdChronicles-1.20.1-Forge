@@ -1,0 +1,941 @@
+{
+  "main0": {
+    "title": "查看怪异录",
+    "content": [
+      "使用怪异录",
+      "打开怪异录,看看里面的东西."
+    ],
+    "message": [
+      "看来你已经会使用这本书了,但是你应该也发现了很多地方是无法使用的,这是因为你现在太弱小了.",
+      "看起来你还是不知道发生了什么,去周围采集一点小东西吧."
+    ],
+    "condition": [
+      [
+        "tag",
+        "0"
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        20
+      ]
+    ],
+    "next": [
+      "main1"
+    ]
+  },
+  "main1": {
+    "title": "采集一些物品",
+    "content": [
+      "采集碎石和野果",
+      "在源界§7(主世界)§r采集碎石和野果."
+    ],
+    "message": [
+      "野果会掉落吃的和一些不同属性的草,这些草可都是很有用的东西哦.碎石主要是掉落一些钱和小石头.",
+      "为什么你没有佩戴法宝...什么你竟然不知道什么是法宝,真是怪人,罢了你去挖一点圆石给我,我给你弄个小玩意."
+    ],
+    "condition": [
+      [
+        "break",
+        "weird_chronicles:weird_chronicles_berry",
+        1
+      ],
+      [
+        "break",
+        "weird_chronicles:weird_chronicles_gravel",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        40
+      ]
+    ],
+    "next": [
+      "main2"
+    ]
+  },
+  "main2": {
+    "title": "第一个法宝",
+    "content": [
+      "采集圆石*20",
+      "在源界§7(主世界)§r采集二十个圆石."
+    ],
+    "message": [
+      "这个小玩意我加了一些特殊的秘法上去,它会吸收你的部分见闻值进行成长,好好培养说不定会有不错的收获.",
+      "快带上吧!然后去找个看起来好欺负的生物试试手."
+    ],
+    "condition": [
+      [
+        "pickup",
+        "minecraft:cobblestone",
+        20
+      ]
+    ],
+    "reward": [
+      [
+        "item",
+        {
+          "itemName": "weird_chronicles:stone_ring_0",
+          "count": 1
+        }
+      ]
+    ],
+    "next": [
+      "main3"
+    ]
+  },
+  "main3": {
+    "title": "尝试战斗",
+    "content": [
+      "击败夜鸡*2",
+      "在源界§7(主世界)§r击败两只夜鸡."
+    ],
+    "message": [
+      "嗯,你很弱,可以说是非常弱了.",
+      "你不信?那你去尝试击败一些有难度的生物吧,这些生物可是会主动攻击你的哦,打不过就跑吧."
+    ],
+    "condition": [
+      [
+        "kill",
+        "weird_chronicles:pheasant",
+        2
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ]
+    ],
+    "next": [
+      "main4"
+    ]
+  },
+  "main4": {
+    "title": "战斗新手",
+    "content": [
+      "击败野猪和毒蛇",
+      "在源界§7(主世界)§r击败野猪和毒蛇."
+    ],
+    "message": [
+      "好,我收回我说过的话,你只是一般弱,差不多和野猪一样.",
+      "看你毛手毛脚的,我再传你一些保命的技巧吧,你去寻一些材料,我教你怎么做最基础的符箓."
+    ],
+    "condition": [
+      [
+        "kill",
+        "weird_chronicles:boar",
+        1
+      ],
+      [
+        "kill",
+        "weird_chronicles:viper",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ]
+    ],
+    "next": [
+      "main5"
+    ]
+  },
+  "main5": {
+    "title": "寻找符箓材料",
+    "content": [
+      "收集黄纸和朱砂以及燧石",
+      "在源界§7(主世界)§r收集黄纸§7(由纸加蒲公英黄合成)§r和燧石以及朱砂."
+    ],
+    "message": [
+      "看着,我只演示一遍!嘿哈哈哈,嘿哈哈哈,吼!",
+      "相信你已经完全明白了怎么制作,就是我那个步骤就好. §7(完全没看懂他是怎么制作的,算了拿出工作台试试看能不能找到合成配方)"
+    ],
+    "condition": [
+      [
+        "crafted",
+        "weird_chronicles:paper_yellow",
+        1
+      ],
+      [
+        "pickup",
+        "weird_chronicles:cinnabar",
+        1
+      ],
+      [
+        "pickup",
+        "minecraft:flint",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ]
+    ],
+    "next": [
+      "main6"
+    ]
+  },
+  "main6": {
+    "title": "制作符箓",
+    "content": [
+      "合成破敌符",
+      "打开工作台,找到破敌符的配方进行合成."
+    ],
+    "message": [
+      "诶诶,你这样是合成不了的...不对呀,你怎么做到的,你竟然真的做出来了这个符,这是怎么办到的.",
+      "算了,不管你是怎么做到了,首先你要知道,你这本书还不完整,去找到破庙里面的乞丐,询问他一些事情."
+    ],
+    "condition": [
+      [
+        "crafted",
+        "weird_chronicles:talisman_damage",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ],
+      [
+        "item",
+        {
+          "itemName": "weird_chronicles:gossip_compass",
+          "count": 1
+        }
+      ]
+    ],
+    "next": [
+      "main7"
+    ]
+  },
+  "main7": {
+    "title": "找到乞丐",
+    "content": [
+      "与乞丐交谈",
+      "找到破庙与乞丐交谈,破庙可以在源界§7(主世界)§r的森林群系中找到."
+    ],
+    "message": [
+      "很好,你现在已经获得了自由进出位面的能力了,不过因为这本书是不完整的,很多篇章都已经遗失了,你可以通过击败这个世界的生物找到藏在他们身上的篇章残页.",
+      "不过在进行狩猎之前,你身上的装备实在是太差了,这样根本没有办法完成我的要求,你先打造一套合适的装备."
+    ],
+    "condition": [
+      [
+        "tag",
+        "7"
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ],
+      [
+        "item",
+        {
+          "itemName": "weird_chronicles:bone",
+          "count": 3
+        }
+      ],
+      [
+        "item",
+        {
+          "itemName": "weird_chronicles:hides",
+          "count": 16
+        }
+      ]
+    ],
+    "next": [
+      "main8"
+    ]
+  },
+  "main8": {
+    "title": "猎人装备",
+    "content": [
+      "合成全套猎人防具和猎人剑",
+      "使用兽皮和兽骨合成全套猎人防具和猎人剑,兽皮和兽骨由野猪或毒蛇等生物掉落."
+    ],
+    "message": [
+      "很好,你已经有一点新手的样子了,希望接下来的小运动不会难倒你.",
+      "去收集一篇完整的怪异录篇章,并且把它装配在怪异录上."
+    ],
+    "condition": [
+      [
+        "crafted",
+        "weird_chronicles:hunter_helmet",
+        1
+      ],
+      [
+        "crafted",
+        "weird_chronicles:hunter_chestplate",
+        1
+      ],
+      [
+        "crafted",
+        "weird_chronicles:hunter_leggings",
+        1
+      ],
+      [
+        "crafted",
+        "weird_chronicles:hunter_boots",
+        1
+      ],
+      [
+        "crafted",
+        "weird_chronicles:hunter_sword",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ],
+      [
+        "item",
+        {
+          "itemName": "weird_chronicles:chapter_chip_dim0",
+          "count": 8
+        }
+      ]
+    ],
+    "next": [
+      "main9"
+    ]
+  },
+  "main9": {
+    "title": "合成篇章",
+    "content": [
+      "合成野猪林篇章",
+      "击败怪异录的生物有概率掉落篇章碎片,九张相同的篇章碎片可以合成对应的篇章."
+    ],
+    "message": [
+      "很好,给他吃下去!然后打开怪异录看看,新的位面已经解锁了.",
+      "走吧!前往野猪林看看有什么新的发现."
+    ],
+    "condition": [
+      [
+        "crafted",
+        "weird_chronicles:chapter_dim0",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ]
+    ],
+    "next": [
+      "main10"
+    ]
+  },
+  "main10": {
+    "title": "新的世界",
+    "content": [
+      "前往野猪林",
+      "使用怪异录前往野猪林."
+    ],
+    "message": [
+      "很好,稀薄的灵炁,看来这里是完全不一样的世界了.",
+      "我感受到了,这个森林是有主人的,现在的你还不够强,去先解决一些烦人的苍蝇."
+    ],
+    "condition": [
+      [
+        "tag",
+        "10"
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ]
+    ],
+    "next": [
+      "main11"
+    ]
+  },
+  "main11": {
+    "title": "击败偷猎者",
+    "content": [
+      "击败偷猎者*20",
+      "找到偷猎者小屋并击败二十名偷猎者.(偷猎者小屋是位面自然生成建筑,生成概率较低,需要比较仔细的寻找)"
+    ],
+    "message": [
+      "很好,他们实在是太烦人了,真是希望永远见不到他们.",
+      "不过就在刚刚,我感受到他们身上有一个不错的法宝,你试试看抢过来."
+    ],
+    "condition": [
+      [
+        "kill",
+        "weird_chronicles:poacher",
+        20
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ]
+    ],
+    "next": [
+      "main12"
+    ]
+  },
+  "main12": {
+    "title": "获得法宝",
+    "content": [
+      "获得狩猎之心",
+      "击败偷猎者有概率掉落法宝狩猎之心,概率不高,测试你人品的时候到了!"
+    ],
+    "message": [
+      "果然有法宝,不过这也太烂了,算了,你将就装带着,反正一个人可以携带三个法宝.",
+      "感觉你已经完全准备好了,好了小子,是时候给你上一课了,去挑战这个位面的王.",
+      "从猎人那里买来美味的诱饵,找到野猪的巢穴,把食物放在中间封豕就会出现."
+    ],
+    "condition": [
+      [
+        "pickup",
+        "weird_chronicles:hunter_heart",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ]
+    ],
+    "next": [
+      "main13"
+    ]
+  },
+  "main13": {
+    "title": "好大的猪",
+    "content": [
+      "击败封豕",
+      "从猎人那买来美味的诱饵,找到野猪的巢穴,将诱饵扔在食盆上就能引来封豕."
+    ],
+    "message": [
+      "好小子,看你呆头呆脑的,想不到真的能成功.",
+      "听说景阳冈的酒非常美味,快带我去尝尝."
+    ],
+    "condition": [
+      [
+        "kill",
+        "weird_chronicles:boar_king",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        60
+      ]
+    ],
+    "next": [
+      "main14"
+    ]
+  },
+  "main14": {
+    "title": "豪饮三百碗",
+    "content": [
+      "前往景阳冈购买一份出门倒",
+      "找到酒馆,酒馆小二会出售出门倒."
+    ],
+    "message": [
+      "快尝尝吧,我已经迫不及待了.",
+      "哦对了...忘记告诉你了,据说在巨石上喝酒,会获得1000点攻击力哦."
+    ],
+    "condition": [
+      [
+        "crafted",
+        "weird_chronicles:liquor",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        80
+      ]
+    ],
+    "next": [
+      "main15"
+    ]
+  },
+  "main15": {
+    "title": "美景美酒",
+    "content": [
+      "在巨石上喝一杯出门倒并击败赤虎",
+      "注意!巨石上饮酒可能会触发历史名场面,请做好心理准备."
+    ],
+    "message": [
+      "哈哈哈,想不到你真的这么好骗.",
+      "算了,不逗你了,我们要走的路还很长呢,下一站桃花岛."
+    ],
+    "condition": [
+      [
+        "kill",
+        "weird_chronicles:red_tiger",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        100
+      ]
+    ],
+    "next": [
+      "main16"
+    ]
+  },
+  "main16": {
+    "title": "劲夫",
+    "content": [
+      "击败桃灵妖",
+      "找到巨形桃树,桃树树干中隐藏着桃树核心,将其破坏就能召唤桃灵妖."
+    ],
+    "message": [
+      "这么漂亮的妹子你都能下手?你够狠的.",
+      "剑冢位面因为一个强大的存在在这里化身成魔,感染了整个位面,让整个位面的生物更加具有攻击性!"
+    ],
+    "condition": [
+      [
+        "kill",
+        "weird_chronicles:peach_fairy",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        120
+      ]
+    ],
+    "next": [
+      "main17"
+    ]
+  },
+  "main17": {
+    "title": "独孤求败",
+    "content": [
+      "击败剑魔",
+      "击败剑灵收集材料合成封印的玄魔剑,将其扔在封剑祭坛即可召唤剑魔."
+    ],
+    "message": [
+      "可惜了,听闻他自命名为独孤求败,想不到也只有这样几分实力.",
+      "小子,你还剩下一个任务,那就是破坏连接地府的锁魔塔!"
+    ],
+    "condition": [
+      [
+        "kill",
+        "weird_chronicles:sworder",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        160
+      ]
+    ],
+    "next": [
+      "main18"
+    ]
+  },
+  "main18": {
+    "title": "锁魔通冥",
+    "content": [
+      "击败链铁兽",
+      "闯过12层锁魔塔.注意,心魔关卡需要注意心魔头上的图案."
+    ],
+    "message": [
+      "你这么弱的身体,我建议你使用继续使用封魔密卷,多锻炼一下自身.",
+      "地府可是一个极其强大的位面,你务必要做好准备."
+    ],
+    "condition": [
+      [
+        "kill",
+        "weird_chronicles:chain_iron_beast",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        200
+      ]
+    ],
+    "next": [
+      "main19"
+    ]
+  },
+  "main19": {
+    "title": "胆量惊人",
+    "content": [
+      "前往鬼火之森",
+      "使用怪异录前往鬼火之森."
+    ],
+    "message": [
+      "想不到你真的有胆量进来,看来它果然没有看错你.",
+      "不过现在你会遇到一些小麻烦,你还是凡人之躯,无法接受更高维度的法则.",
+      "比如你现在碰到的最低级的瘴气,按我说的做,去收集一枚冤魂果."
+    ],
+    "condition": [
+      [
+        "tag",
+        "19"
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        300
+      ]
+    ],
+    "next": [
+      "main20"
+    ]
+  },
+  "main20": {
+    "title": "避瘴",
+    "content": [
+      "获得冤魂果",
+      "冤魂果就长在随处可见的冤魂花上,破坏就有概率掉落."
+    ],
+    "message": [
+      "吃了它,你就能短暂的不被瘴气侵蚀了.另外这是镇魂符,它的效果比冤魂果还要持久,你可以自己合成它.",
+      "但还是不够,你需要找到一种可以彻底屏蔽瘴气的法宝,一劳永逸."
+    ],
+    "condition": [
+      [
+        "pickup",
+        "weird_chronicles:wrong_soul_fruit",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "item",
+        {
+          "itemName": "weird_chronicles:talisman_soul_suppress",
+          "count": 1
+        }
+      ]
+    ],
+    "next": [
+      "main21"
+    ]
+  },
+  "main21": {
+    "title": "摸金校尉",
+    "content": [
+      "获得裹尸布",
+      "找到孤坟,抄起铁锹挖到棺材,破坏就有概率掉落裹尸布."
+    ],
+    "message": [
+      "嗯,没错就是它了,把它装备在身上就好.",
+      "现在你这个躯体只是凡人之躯,必须经过轮回汤的改造才能变成仙人之躯,承受更位面度的法则.",
+      "你在来的路上是不是见过很多孤坟,记住每个都不能放过,轮回汤其中一味关键材料就在里面."
+    ],
+    "condition": [
+      [
+        "pickup",
+        "weird_chronicles:shroud",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        400
+      ]
+    ],
+    "next": [
+      "main22"
+    ]
+  },
+  "main22": {
+    "title": "忘川水·魂",
+    "content": [
+      "获得忘川水·魂",
+      "破坏棺材有概率召唤旱魃,击败旱魃掉落忘川水·魂."
+    ],
+    "message": [
+      "没错,就是它!忘川河的水,继续前往下个位面收集轮回汤材料.",
+      "那是传说中的灾祸妖狐的领地,它非常狡猾,不会轻易的现身.",
+      "想引诱其现身必须要准备六盏颜色不一样的魂灯."
+    ],
+    "condition": [
+      [
+        "pickup",
+        "weird_chronicles:rebirth_water",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        400
+      ]
+    ],
+    "next": [
+      "main23"
+    ]
+  },
+  "main23": {
+    "title": "六盏魂灯",
+    "content": [
+      "合成六盏颜色不一样的魂灯",
+      "部分怪物掉落的魄之火可以和熄灭的魂灯合成相应颜色的魂灯."
+    ],
+    "message": [
+      "妖狐非常需要这些灵魂,有了这六盏灯,一定可以让它现身的.",
+      "找到妖狐祭坛,将你收集到的些魂灯放上去妖狐就会被引诱出来"
+    ],
+    "condition": [
+      [
+        "crafted",
+        "weird_chronicles:soul_lantern_red",
+        1
+      ],
+      [
+        "crafted",
+        "weird_chronicles:soul_lantern_orange",
+        1
+      ],
+      [
+        "crafted",
+        "weird_chronicles:soul_lantern_yellow",
+        1
+      ],
+      [
+        "crafted",
+        "weird_chronicles:soul_lantern_green",
+        1
+      ],
+      [
+        "crafted",
+        "weird_chronicles:soul_lantern_blue",
+        1
+      ],
+      [
+        "crafted",
+        "weird_chronicles:soul_lantern_purple",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        600
+      ]
+    ],
+    "next": [
+      "main24"
+    ]
+  },
+  "main24": {
+    "title": "彼岸花·魄",
+    "content": [
+      "获得彼岸花·魄",
+      "击败灾祸妖狐掉落彼岸花·魄."
+    ],
+    "message": [
+      "想不到它已经修炼成六尾形态了,还好不是九尾的.",
+      "妖狐每多一只尾巴可以增加数倍实力,如果是九尾形态,可能整个冥府都将掀起腥风血雨.",
+      "之后那位就不是现在的你可以挑战的了,不过还有一线生机.",
+      "去找一个道士吧,交给他黑魂结晶,有一定概率可以获得那个重要的东西."
+    ],
+    "condition": [
+      [
+        "pickup",
+        "weird_chronicles:rebirth_flower",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        800
+      ]
+    ],
+    "next": [
+      "main25"
+    ]
+  },
+  "main25": {
+    "title": "无名道士",
+    "content": [
+      "前往酆都废墟获得灭灵符",
+      "道士会随机出现在酆都废墟的各个角落,交给他黑魂结晶有概率获得灭灵符."
+    ],
+    "message": [
+      "很好,有了它,你就可以直接让它进入重伤状态了.",
+      "召唤钟馗需要先击败黑白无常和牛头马面获得冥灵精气."
+    ],
+    "condition": [
+      [
+        "pickup",
+        "weird_chronicles:talisman_soul_annihilate",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        1000
+      ]
+    ],
+    "next": [
+      "main26"
+    ]
+  },
+  "main26": {
+    "title": "冥府公务员",
+    "content": [
+      "获得冥灵精气",
+      "找到冥府祭坛,使用黑魂精魄召唤黑白无常牛头马面,黑魂精魄通过合成获得."
+    ],
+    "message": [
+      "一缕冥灵精气并不能合成冥灵精魄,你还需要多来几遍.",
+      "钟馗很强!千万不要选择硬碰硬,可以使用灭灵符对他进行削弱."
+    ],
+    "condition": [
+      [
+        "pickup",
+        "weird_chronicles:wrong_soul_energy",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        1200
+      ]
+    ],
+    "next": [
+      "main27"
+    ]
+  },
+  "main27": {
+    "title": "三生石·灵",
+    "content": [
+      "获得三生石·灵",
+      "击败钟馗掉落三生石·灵."
+    ],
+    "message": [
+      "终于,轮回汤的材料集齐了!",
+      "轮回汤是帮助你脱离凡体的必要道具,只有脱离了凡体你才能前往更高的位面."
+    ],
+    "condition": [
+      [
+        "pickup",
+        "weird_chronicles:rebirth_stone",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        1400
+      ]
+    ],
+    "next": [
+      "main28"
+    ]
+  },
+  "main28": {
+    "title": "轮回汤",
+    "content": [
+      "前往奈何桥畔获得轮回汤",
+      "按顺序将忘川水·魂/彼岸花·魄/三生石·灵交给孟婆获得轮回汤."
+    ],
+    "message": [
+      "喝下它,你将脱离凡体,成就仙体.",
+      "现在你已经成就仙体,但这仅仅只是一个开始,仙体还有很多缺陷,比如仅仅是肉体强壮,但是灵魂还不够强韧.",
+      "不过小子你的运气很好,地府是一个锻炼灵魂的好地方,为了达到更高的境界,你去把十殿阎罗给挑了吧!"
+    ],
+    "condition": [
+      [
+        "pickup",
+        "weird_chronicles:chapter_dim9",
+        1
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        1600
+      ]
+    ],
+    "next": [
+      "main29"
+    ]
+  },
+  "main29": {
+    "title": "十殿阎罗",
+    "content": [
+      "击败十殿阎罗",
+      "§c敬 请 期 待§r"
+    ],
+    "message": [
+      "不错,现在你的灵魂已经勉强可以跟上你的仙体了,我现在就来激发你身体内的能力,让你的仙体更进一步!",
+      "你已经拥有可以媲美神体的仙体了,虽然你的仙体相对神体还不够强大,但你拥有无限成长的可能."
+    ],
+    "condition": [
+      [
+        "tag",
+        "30"
+      ]
+    ],
+    "reward": [
+      [
+        "ranks",
+        0,
+        2000
+      ]
+    ],
+    "next": [
+      "main31"
+    ]
+  }
+}

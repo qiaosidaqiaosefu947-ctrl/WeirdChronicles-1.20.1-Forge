@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  o",
+    " o ",
+    "o  "
+  ],
+  "key": {
+    "o": {
+      "item": "weird_chronicles:item_core_1"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:shroud",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "x x",
+    "x x"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:hides"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:hunter_boots",
+    "count": 1
+  }
+}

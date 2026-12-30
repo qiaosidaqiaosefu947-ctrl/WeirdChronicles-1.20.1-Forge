@@ -1,0 +1,54 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.6,
+  "downfall": 0.5,
+  "effects": {
+    "sky_color": 3546642,
+    "fog_color": 9390617,
+    "water_color": 16746279,
+    "water_fog_color": 16746279,
+    "grass_color": 6046516,
+    "foliage_color": 5060652,
+    "particle": {
+      "options": {
+        "type": "minecraft:crimson_spore"
+      },
+      "probability": 0.04
+    }
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "weird_chronicles:dim_reed",
+      "weird_chronicles:dim_reed_tall",
+      "weird_chronicles:dim_ghost_grass",
+      "weird_chronicles:dim_ethereal_grass",
+      "weird_chronicles:dim_ethereal_flower",
+      "weird_chronicles:dim_higan_flower",
+      "weird_chronicles:dim_wrong_soul_ore",
+      "weird_chronicles:dim_rebirth_ore",
+      "weird_chronicles:dim_fengdu_huaishu0",
+      "weird_chronicles:dim_fengdu_huaishu1",
+      "weird_chronicles:dim_fengdu_huaishu2",
+      "weird_chronicles:dim_fengdu_huaishu3",
+      "weird_chronicles:dim_fengdu_zhenhunbei",
+      "weird_chronicles:dim_fengdu_fengdufeixu0",
+      "weird_chronicles:dim_fengdu_fengdufeixu1",
+      "weird_chronicles:dim_fengdu_fengdufeixu2",
+      "weird_chronicles:dim_fengdu_fengdufeixu3",
+      "weird_chronicles:dim_fengdu_fengdufeixu4"
+    ],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

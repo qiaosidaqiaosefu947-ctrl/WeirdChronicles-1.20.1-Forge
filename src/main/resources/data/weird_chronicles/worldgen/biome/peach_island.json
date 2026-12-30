@@ -1,0 +1,61 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.7,
+  "downfall": 0.8,
+  "effects": {
+    "sky_color": 16762572,
+    "fog_color": 16755119,
+    "water_color": 16755119,
+    "water_fog_color": 16755119,
+    "grass_color": 6867288,
+    "foliage_color": 5945420
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "weird_chronicles:overworld_cinnabar_ore",
+      "weird_chronicles:overworld_jade_ore",
+      "weird_chronicles:overworld_tungsten_steel_ore"
+    ],
+    [],
+    [],
+    [
+      "weird_chronicles:overworld_berry",
+      "weird_chronicles:overworld_gravel",
+      "weird_chronicles:dim_peach_xiaoshu_6",
+      "weird_chronicles:dim_peach_xiaoshu_7",
+      "weird_chronicles:dim_peach_xiaoshu_8",
+      "weird_chronicles:dim_peach_xiaoshu_9",
+      "weird_chronicles:dim_peach_xiaoshu_10",
+      "weird_chronicles:dim_peach_shu_2",
+      "weird_chronicles:dim_peach_shu_3",
+      "weird_chronicles:dim_peach_shu_4",
+      "weird_chronicles:dim_peach_w_taoshu_0",
+      "weird_chronicles:dim_peach_p_taoshu_0",
+      "weird_chronicles:dim_peach_r_taoshu_0",
+      "weird_chronicles:dim_peach_w_taoshu_1",
+      "weird_chronicles:dim_peach_p_taoshu_1",
+      "weird_chronicles:dim_peach_r_taoshu_1",
+      "weird_chronicles:dim_peach_w_taoshu_2",
+      "weird_chronicles:dim_peach_p_taoshu_2",
+      "weird_chronicles:dim_peach_r_taoshu_2",
+      "weird_chronicles:dim_peach_w_taoshu_3",
+      "weird_chronicles:dim_peach_p_taoshu_3",
+      "weird_chronicles:dim_peach_r_taoshu_3",
+      "weird_chronicles:dim_peach_w_taoshu_4",
+      "weird_chronicles:dim_peach_p_taoshu_4",
+      "weird_chronicles:dim_peach_r_taoshu_4",
+      "weird_chronicles:dim_peach_nongyuantianju",
+      "weird_chronicles:dim_peach_nupufang"
+    ],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

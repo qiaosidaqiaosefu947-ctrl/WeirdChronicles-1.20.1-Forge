@@ -1,0 +1,27 @@
+[
+  {
+    "title": "侠阶",
+    "required": 100,
+    "max": 20
+  },
+  {
+    "title": "灵阶",
+    "required": 200,
+    "max": 25
+  },
+  {
+    "title": "仙阶",
+    "required": 400,
+    "max": 35
+  },
+  {
+    "title": "神阶",
+    "required": 800,
+    "max": 50
+  },
+  {
+    "title": "圣阶",
+    "required": 1600,
+    "max": 70
+  }
+]

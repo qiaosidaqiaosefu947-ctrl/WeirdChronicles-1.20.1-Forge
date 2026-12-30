@@ -1,0 +1,48 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.2,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 16768169,
+    "fog_color": 16768169,
+    "water_color": 16768169,
+    "water_fog_color": 16768169,
+    "grass_color": 12564309,
+    "foliage_color": 11445290
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "weird_chronicles:overworld_cinnabar_ore",
+      "weird_chronicles:overworld_jade_ore",
+      "weird_chronicles:overworld_tungsten_steel_ore"
+    ],
+    [],
+    [],
+    [
+      "weird_chronicles:overworld_berry",
+      "weird_chronicles:overworld_gravel",
+      "weird_chronicles:dim_jingyang_xiaoshu_2",
+      "weird_chronicles:dim_jingyang_xiaoshu_3",
+      "weird_chronicles:dim_jingyang_xiaoshu_4",
+      "weird_chronicles:dim_jingyang_xiaoshu_5",
+      "weird_chronicles:dim_jingyang_xiaoshu_6",
+      "weird_chronicles:dim_jingyang_gaoshu_0",
+      "weird_chronicles:dim_jingyang_gaoshu_1",
+      "weird_chronicles:dim_jingyang_gaoshu_3",
+      "weird_chronicles:dim_jingyang_gaoshu_4",
+      "weird_chronicles:dim_jingyang_jiuguan",
+      "weird_chronicles:dim_jingyang_shanzaiqianxian",
+      "weird_chronicles:dim_jingyang_jushi"
+    ],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

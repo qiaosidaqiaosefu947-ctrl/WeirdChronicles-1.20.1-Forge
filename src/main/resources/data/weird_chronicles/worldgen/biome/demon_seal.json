@@ -1,0 +1,41 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 5570560,
+    "fog_color": 8912896,
+    "water_color": 16711680,
+    "water_fog_color": 16711680,
+    "grass_color": 6961722,
+    "foliage_color": 6961722,
+    "particle": {
+      "options": {
+        "type": "minecraft:ash"
+      },
+      "probability": 0.015
+    }
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "weird_chronicles:dim_demon_tielian_0",
+      "weird_chronicles:dim_demon_tielian_1",
+      "weird_chronicles:dim_demon_tielian_2",
+      "weird_chronicles:dim_demon_tielian_3",
+      "weird_chronicles:dim_demon_tielian_4"
+    ],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

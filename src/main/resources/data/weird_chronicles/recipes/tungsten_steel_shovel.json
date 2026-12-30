@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " o ",
+    "xux",
+    " u "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:tungsten_steel_ingot"
+    },
+    "u": {
+      "item": "minecraft:stick"
+    },
+    "o": {
+      "item": "weird_chronicles:bone"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:tungsten_steel_shovel",
+    "count": 1
+  }
+}

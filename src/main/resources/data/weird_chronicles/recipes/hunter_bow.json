@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " xo",
+    "x o",
+    " xo"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:bone"
+    },
+    "o": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:hunter_bow",
+    "count": 1
+  }
+}

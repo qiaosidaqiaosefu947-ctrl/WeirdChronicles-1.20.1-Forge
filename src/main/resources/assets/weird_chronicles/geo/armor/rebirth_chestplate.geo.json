@@ -1,0 +1,151 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.rebirth_chestplate",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 4,
+        "visible_bounds_offset": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "pivot": [
+            0.0,
+            24.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.5,
+                14.5,
+                -2.5
+              ],
+              "uv": [
+                0,
+                18
+              ],
+              "size": [
+                9,
+                10,
+                5
+              ]
+            },
+            {
+              "origin": [
+                -4.5,
+                5.5,
+                2.6
+              ],
+              "uv": [
+                44,
+                44
+              ],
+              "size": [
+                9,
+                19,
+                1
+              ]
+            },
+            {
+              "origin": [
+                -6.5,
+                21.5,
+                2.5
+              ],
+              "uv": [
+                35,
+                52
+              ],
+              "mirror": true,
+              "size": [
+                2,
+                3,
+                1
+              ]
+            },
+            {
+              "origin": [
+                4.5,
+                21.5,
+                2.5
+              ],
+              "uv": [
+                35,
+                52
+              ],
+              "size": [
+                2,
+                3,
+                1
+              ]
+            }
+          ],
+          "name": "armorBody"
+        },
+        {
+          "pivot": [
+            5.0,
+            22.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4.0,
+                19.5,
+                -2.5
+              ],
+              "inflate": 0.5,
+              "uv": [
+                23,
+                28
+              ],
+              "size": [
+                8,
+                5,
+                5
+              ]
+            }
+          ],
+          "name": "armorLeftArm"
+        },
+        {
+          "pivot": [
+            -5.0,
+            22.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -12.0,
+                19.5,
+                -2.5
+              ],
+              "inflate": 0.5,
+              "uv": [
+                23,
+                28
+              ],
+              "mirror": true,
+              "size": [
+                8,
+                5,
+                5
+              ]
+            }
+          ],
+          "name": "armorRightArm"
+        }
+      ]
+    }
+  ]
+}

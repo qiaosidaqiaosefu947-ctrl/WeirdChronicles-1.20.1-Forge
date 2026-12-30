@@ -1,0 +1,464 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "bones": [
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "name": "all"
+        },
+        {
+          "pivot": [
+            0.13889,
+            9.5,
+            29
+          ],
+          "name": "bone9",
+          "parent": "all"
+        },
+        {
+          "pivot": [
+            0.19025,
+            31.5,
+            28.87868
+          ],
+          "name": "bone14",
+          "parent": "bone9"
+        },
+        {
+          "pivot": [
+            -7.08611,
+            31,
+            -61.915
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -24.08611,
+                31,
+                -78.915
+              ],
+              "pivot": [
+                -7.08611,
+                31,
+                -61.915
+              ],
+              "rotation": [
+                0,
+                -5,
+                90
+              ],
+              "uv": [
+                0,
+                144
+              ],
+              "size": [
+                34,
+                0,
+                34
+              ]
+            }
+          ],
+          "name": "bone11",
+          "parent": "all"
+        },
+        {
+          "pivot": [
+            -7.08611,
+            31,
+            -61.915
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -24.08611,
+                31.04,
+                -78.915
+              ],
+              "pivot": [
+                -7.08611,
+                31,
+                -61.915
+              ],
+              "rotation": [
+                0,
+                -5,
+                90
+              ],
+              "uv": [
+                0,
+                144
+              ],
+              "size": [
+                34,
+                0,
+                34
+              ]
+            }
+          ],
+          "name": "bone16",
+          "parent": "all"
+        },
+        {
+          "pivot": [
+            -0.00244,
+            28.59455,
+            40.28781
+          ],
+          "rotation": [
+            0,
+            -2.5,
+            0
+          ],
+          "name": "bone6",
+          "parent": "all"
+        },
+        {
+          "pivot": [
+            1.99889,
+            10.5,
+            29
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -72.15502,
+                71.67748,
+                32.0869
+              ],
+              "pivot": [
+                -0.00293,
+                71.84791,
+                29.24306
+              ],
+              "rotation": [
+                0,
+                0,
+                90
+              ],
+              "uv": [
+                0,
+                244
+              ],
+              "size": [
+                113,
+                0,
+                117
+              ]
+            }
+          ],
+          "name": "bone12",
+          "parent": "bone6"
+        },
+        {
+          "pivot": [
+            -0.80022,
+            0.204,
+            1
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -24,
+                -0.5,
+                -29
+              ],
+              "uv": [
+                117,
+                90
+              ],
+              "size": [
+                48,
+                16,
+                5
+              ]
+            },
+            {
+              "origin": [
+                -24,
+                -0.5,
+                24
+              ],
+              "uv": [
+                263,
+                450
+              ],
+              "size": [
+                48,
+                16,
+                5
+              ]
+            },
+            {
+              "origin": [
+                24,
+                -0.5,
+                -24
+              ],
+              "uv": [
+                54,
+                144
+              ],
+              "size": [
+                5,
+                16,
+                48
+              ]
+            },
+            {
+              "origin": [
+                -29,
+                -0.48,
+                -24
+              ],
+              "uv": [
+                372,
+                407
+              ],
+              "size": [
+                5,
+                16,
+                48
+              ]
+            }
+          ],
+          "name": "bone4",
+          "parent": "all"
+        },
+        {
+          "pivot": [
+            -0.00111,
+            11,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -19.91611,
+                3.5,
+                -19.915
+              ],
+              "uv": [
+                0,
+                90
+              ],
+              "size": [
+                39.83,
+                15,
+                39.83
+              ]
+            }
+          ],
+          "name": "bone17",
+          "parent": "bone4"
+        },
+        {
+          "pivot": [
+            0,
+            20,
+            0
+          ],
+          "name": "shenti",
+          "parent": "all"
+        },
+        {
+          "pivot": [
+            -0.75,
+            21.25,
+            5.25
+          ],
+          "name": "bone10",
+          "parent": "shenti"
+        },
+        {
+          "pivot": [
+            0.25,
+            21.8,
+            4.88
+          ],
+          "name": "bone8",
+          "parent": "bone10"
+        },
+        {
+          "pivot": [
+            9.25,
+            29.75,
+            4.76
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.75,
+                14.75,
+                3.76
+              ],
+              "pivot": [
+                0.25,
+                22,
+                4.76
+              ],
+              "rotation": [
+                0,
+                0,
+                47.5
+              ],
+              "uv": [
+                93,
+                0
+              ],
+              "size": [
+                34,
+                36.25,
+                0
+              ]
+            }
+          ],
+          "name": "bone15",
+          "parent": "bone8"
+        },
+        {
+          "pivot": [
+            -3.25,
+            25,
+            0
+          ],
+          "name": "zshou",
+          "parent": "shenti"
+        },
+        {
+          "pivot": [
+            -8.25,
+            20,
+            2
+          ],
+          "name": "bone",
+          "parent": "zshou"
+        },
+        {
+          "pivot": [
+            -6.26143,
+            14.58929,
+            0.38213
+          ],
+          "name": "bone7",
+          "parent": "bone"
+        },
+        {
+          "pivot": [
+            -0.75,
+            14,
+            -0.25
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.26,
+                14.75,
+                -21
+              ],
+              "uv": [
+                172,
+                9
+              ],
+              "size": [
+                0,
+                32.75,
+                36
+              ]
+            }
+          ],
+          "name": "bone13",
+          "parent": "bone7"
+        },
+        {
+          "pivot": [
+            3.25,
+            25,
+            0
+          ],
+          "name": "yshou",
+          "parent": "shenti"
+        },
+        {
+          "pivot": [
+            8.25,
+            20,
+            2.25
+          ],
+          "name": "bone2",
+          "parent": "yshou"
+        },
+        {
+          "pivot": [
+            6.17745,
+            18.56764,
+            0
+          ],
+          "name": "bone5",
+          "parent": "bone2"
+        },
+        {
+          "pivot": [
+            7,
+            14.25,
+            0
+          ],
+          "name": "ztui",
+          "parent": "shenti"
+        },
+        {
+          "pivot": [
+            7,
+            7,
+            -2
+          ],
+          "name": "bone3",
+          "parent": "ztui"
+        },
+        {
+          "pivot": [
+            2,
+            14.25,
+            0
+          ],
+          "name": "ytui",
+          "parent": "shenti"
+        },
+        {
+          "pivot": [
+            2,
+            7,
+            -2
+          ],
+          "name": "ytui2",
+          "parent": "ytui"
+        },
+        {
+          "pivot": [
+            0,
+            26,
+            0
+          ],
+          "name": "tou",
+          "parent": "shenti"
+        }
+      ],
+      "description": {
+        "texture_height": 512,
+        "visible_bounds_offset": [
+          0,
+          5,
+          0
+        ],
+        "texture_width": 512,
+        "visible_bounds_width": 20,
+        "identifier": "geometry.sworder_r",
+        "visible_bounds_height": 18
+      }
+    }
+  ]
+}

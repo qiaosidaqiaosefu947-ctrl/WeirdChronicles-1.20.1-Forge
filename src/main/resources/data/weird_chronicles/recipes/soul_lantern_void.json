@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xxx",
+    "x x",
+    "xxx"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:dark_soul_stone"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:soul_lantern_void",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  x",
+    "  x",
+    "  x"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:paper_red"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:weird_chronicles_sticker_2",
+    "count": 1
+  }
+}

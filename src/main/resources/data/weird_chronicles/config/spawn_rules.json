@@ -1,0 +1,361 @@
+[
+  {
+    "entity": "bamboo_ghost",
+    "weight": 100,
+    "min_count": 3,
+    "max_count": 4,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins",
+      "ghostfire_forest",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "black_fox",
+    "weight": 100,
+    "min_count": 2,
+    "max_count": 3,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins",
+      "ghostfire_forest",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "boar",
+    "weight": 60,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "boar_forest",
+      "jingyang_ridge",
+      "overworld"
+    ]
+  },
+  {
+    "entity": "dead_tiger",
+    "weight": 100,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins",
+      "ghostfire_forest",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "demon_scorpion",
+    "weight": 100,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins"
+    ]
+  },
+  {
+    "entity": "demon_spider",
+    "weight": 100,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins"
+    ]
+  },
+  {
+    "entity": "demon_tree_spirit",
+    "weight": 50,
+    "min_count": 0,
+    "max_count": 1,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins",
+      "ghostfire_forest",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "ghost",
+    "weight": 100,
+    "min_count": 2,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "ghostfire_forest",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "goat",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "jingyang_ridge",
+      "overworld",
+      "peach_island",
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "goblin",
+    "weight": 100,
+    "min_count": 2,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "ghostfire_forest",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "greed_ghost",
+    "weight": 50,
+    "min_count": 0,
+    "max_count": 1,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins",
+      "ghostfire_forest",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "grizzly",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "jingyang_ridge",
+      "peach_island"
+    ]
+  },
+  {
+    "entity": "jackals_and_wolves",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "jingyang_ridge"
+    ]
+  },
+  {
+    "entity": "lizard",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "peach_island",
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "magic_bear",
+    "weight": 100,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins",
+      "ghostfire_forest",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "pheasant",
+    "weight": 80,
+    "min_count": 3,
+    "max_count": 4,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "boar_forest",
+      "jingyang_ridge",
+      "overworld",
+      "peach_island",
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "prison_wolf",
+    "weight": 100,
+    "min_count": 2,
+    "max_count": 3,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins",
+      "ghostfire_forest",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "python",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "peach_island"
+    ]
+  },
+  {
+    "entity": "red_fox",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "boar_forest",
+      "jingyang_ridge",
+      "overworld",
+      "peach_island",
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "secret_woman",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "peach_island"
+    ]
+  },
+  {
+    "entity": "squirrel",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "boar_forest",
+      "jingyang_ridge",
+      "overworld",
+      "peach_island",
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "stele_spirit",
+    "weight": 50,
+    "min_count": 1,
+    "max_count": 1,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins",
+      "silent_plain"
+    ]
+  },
+  {
+    "entity": "sword_lion",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "sword_rhinoceros",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "sword_tiger",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "taoist_lin",
+    "weight": 40,
+    "min_count": 0,
+    "max_count": 1,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "fengdu_ruins"
+    ]
+  },
+  {
+    "entity": "tortoise",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "overworld",
+      "peach_island",
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "uang",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "overworld",
+      "sword_tomb"
+    ]
+  },
+  {
+    "entity": "viper",
+    "weight": 40,
+    "min_count": 3,
+    "max_count": 4,
+    "min_light": 0,
+    "max_light": 15,
+    "dimensions": [
+      "jingyang_ridge",
+      "overworld"
+    ]
+  }
+]

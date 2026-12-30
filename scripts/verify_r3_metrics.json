@@ -1,0 +1,250 @@
+{
+  "passed": 30,
+  "total": 30,
+  "r3_stats": {
+    "total_files": 2905,
+    "java_files": 88,
+    "java_lines": 10049,
+    "json_files": 1647,
+    "nbt_files": 128,
+    "entity_loot_tables": 85,
+    "png_files": 841,
+    "ogg_files": 27
+  },
+  "complete_stats": {
+    "total_files": 2543,
+    "java_files": 76,
+    "json_files": 1337,
+    "nbt_files": 128,
+    "png_files": 841,
+    "ogg_files": 27
+  },
+  "r1_stats": {
+    "total_files": 2869,
+    "java_files": 87,
+    "json_files": 1631,
+    "nbt_files": 128,
+    "png_files": 841,
+    "ogg_files": 27
+  },
+  "r2_stats": {
+    "total_files": 2885,
+    "java_files": 87,
+    "json_files": 1632,
+    "nbt_files": 128,
+    "png_files": 841,
+    "ogg_files": 27
+  },
+  "results": [
+    {
+      "id": "R3-01",
+      "title": "Java源码语法平衡与包路径校验",
+      "passed": true,
+      "tier": "D",
+      "detail": "88个Java文件(10049行), 错误=0 []"
+    },
+    {
+      "id": "R3-02",
+      "title": "清理失效方法与旧符号引用检查",
+      "passed": true,
+      "tier": "D",
+      "detail": "失效引用=0 []"
+    },
+    {
+      "id": "R3-03",
+      "title": "全量JSON与MCMETA语法校验",
+      "passed": true,
+      "tier": "D",
+      "detail": "1647个文件, 损坏=0"
+    },
+    {
+      "id": "R3-04",
+      "title": "六色魂灯大阵召唤祸狐机制恢复",
+      "passed": true,
+      "tier": "D",
+      "detail": "6色偏移坐标与祸狐校验先于方块替换"
+    },
+    {
+      "id": "R3-05",
+      "title": "孟婆无敌与三阶段每玩家持久化交付",
+      "passed": true,
+      "tier": "D",
+      "detail": "MengpoStage持久化+三阶段顺序交付+清空击杀掉落"
+    },
+    {
+      "id": "R3-06",
+      "title": "林道长暗魂晶加权置换与回血冷却",
+      "passed": true,
+      "tier": "D",
+      "detail": "50/25/15/9/1%权重+2秒冷却+jiaxue回血+任务推进"
+    },
+    {
+      "id": "R3-07",
+      "title": "全部15名技能Boss注册为WeirdBossEntity",
+      "passed": true,
+      "tier": "D",
+      "detail": "15/15校验, 异常=[]"
+    },
+    {
+      "id": "R3-08",
+      "title": "钟馗真身安全转化与共享掉落表",
+      "passed": true,
+      "tier": "D",
+      "detail": "先确认addFreshEntity再discard并继承仇恨目标，zhongkui_s.json与zhongkui.json一致"
+    },
+    {
+      "id": "R3-09",
+      "title": "补齐17份实体映射掉落表及有主灵宠/召唤物禁掉落",
+      "passed": true,
+      "tier": "D",
+      "detail": "缺失=0, WeirdPetEntity/WeirdMonsterEntity均覆写shouldDropLoot"
+    },
+    {
+      "id": "R3-10",
+      "title": "全局高血量系统覆盖全部32种>1024血量实体",
+      "passed": true,
+      "tier": "D",
+      "detail": "已覆盖=32/32, 偏差=[]"
+    },
+    {
+      "id": "R3-11",
+      "title": "百万血量1点伤害精确扣减单元测试",
+      "passed": true,
+      "tier": "C",
+      "detail": "1000次1点伤害后剩余=999000.0 (零截断失真，已替代旧版0.01下限缩放)"
+    },
+    {
+      "id": "R3-12",
+      "title": "封魔塔血量锁防品阶覆盖机制",
+      "passed": true,
+      "tier": "D",
+      "detail": "wc_tower_hp_locked与EntityRankService联动"
+    },
+    {
+      "id": "R3-13",
+      "title": "高血量实体治疗事件等比同步",
+      "passed": true,
+      "tier": "D",
+      "detail": "EntityHealthService拦截LivingHealEvent同步虚拟血池"
+    },
+    {
+      "id": "R3-14",
+      "title": "年兽烟花/爆竹5%单一触发去重",
+      "passed": true,
+      "tier": "D",
+      "detail": "仅保留WorldGameplayEventHandler单点5%判定"
+    },
+    {
+      "id": "R3-15",
+      "title": "封魔塔传送篇章权限校验",
+      "passed": true,
+      "tier": "D",
+      "detail": "canAccessTowerTeleport强制检查封魔篇章或创造模式"
+    },
+    {
+      "id": "R3-16",
+      "title": "封魔塔挑战实体标签隔离防误删",
+      "passed": true,
+      "tier": "D",
+      "detail": "仅清理wc_tower_challenge=true实体，保护传送石/NPC/灵宠"
+    },
+    {
+      "id": "R3-17",
+      "title": "结构放置返回值校验与分片级去重持久化",
+      "passed": true,
+      "tier": "D",
+      "detail": "DimensionStructureService与OverworldFeatureService均已接入"
+    },
+    {
+      "id": "R3-18",
+      "title": "128座建筑无损转换脚本往返一致性测试",
+      "passed": true,
+      "tier": "C",
+      "detail": "校验=128/128, 调色板差异=0"
+    },
+    {
+      "id": "R3-19",
+      "title": "封魔塔生存模式放置与破坏保护恢复",
+      "passed": true,
+      "tier": "D",
+      "detail": "onBlockPlace与onBlockBreak均已拦截"
+    },
+    {
+      "id": "R3-20",
+      "title": "封魔工具自动熔炼机制恢复",
+      "passed": true,
+      "tier": "D",
+      "detail": "支持seal_demon_pickaxe/axe/shovel原生熔炉配方直出"
+    },
+    {
+      "id": "R3-21",
+      "title": "竹/桃/石长凳右键坐下机制恢复",
+      "passed": true,
+      "tier": "D",
+      "detail": "3种长凳生成common_bench并骑乘，下马自动清理"
+    },
+    {
+      "id": "R3-22",
+      "title": "实体品阶体型同步缩放与ignore_scale豁免",
+      "passed": true,
+      "tier": "D",
+      "detail": "WeirdGeoEntity+WeirdGeoRenderer+EntityRankService三端打通"
+    },
+    {
+      "id": "R3-23",
+      "title": "Boss技能索引与攻击动画对齐及钟馗/旱魃动画补齐",
+      "passed": true,
+      "tier": "D",
+      "detail": "zhongkui/zhongkui_s 4段攻击、drought_demon 2段攻击已接入"
+    },
+    {
+      "id": "R3-24",
+      "title": "树苗成长与9类符箓飞行拖尾粒子接入",
+      "passed": true,
+      "tier": "D",
+      "detail": "WeirdSaplingBlock与WeirdProjectileEntity已接入"
+    },
+    {
+      "id": "R3-25",
+      "title": "HUD/增幅台/封魔塔UI原版贴图引用实存校验",
+      "passed": true,
+      "tier": "D",
+      "detail": "引用贴图=6, 缺失=[]"
+    },
+    {
+      "id": "R3-26",
+      "title": "主线main28->main29原版版本终点平滑提示",
+      "passed": true,
+      "tier": "D",
+      "detail": "不伪造main31，完成main28后清晰提示版本终点"
+    },
+    {
+      "id": "R3-27",
+      "title": "10维度/10群系/10噪声配置完整性回归",
+      "passed": true,
+      "tier": "D",
+      "detail": "dimension=10, biome=10, noise_settings=10"
+    },
+    {
+      "id": "R3-28",
+      "title": "Forge 47.2.20 + Java 17 + GeckoLib 4.4.9构建配置校验",
+      "passed": true,
+      "tier": "D",
+      "detail": "build.gradle目标环境完整"
+    },
+    {
+      "id": "R3-29",
+      "title": "四份历史/原版基准压缩包完好无损校验",
+      "passed": true,
+      "tier": "D",
+      "detail": "原版+Complete+R1+R2均未覆盖"
+    },
+    {
+      "id": "R3-30",
+      "title": "沙盒环境编译与游戏实机能力边界诚实声明",
+      "passed": true,
+      "tier": "E",
+      "detail": "当前离线沙盒仅含JRE 17(无javac/Gradle/外网)，真实编译(B)与实机验收(A)需本地执行./gradlew build"
+    }
+  ]
+}

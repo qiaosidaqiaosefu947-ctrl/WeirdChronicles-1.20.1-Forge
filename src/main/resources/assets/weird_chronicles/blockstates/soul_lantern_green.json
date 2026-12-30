@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "weird_chronicles:block/soul_lantern_green"
+    },
+    "facing=east": {
+      "model": "weird_chronicles:block/soul_lantern_green"
+    },
+    "facing=south": {
+      "model": "weird_chronicles:block/soul_lantern_green"
+    },
+    "facing=west": {
+      "model": "weird_chronicles:block/soul_lantern_green"
+    }
+  }
+}

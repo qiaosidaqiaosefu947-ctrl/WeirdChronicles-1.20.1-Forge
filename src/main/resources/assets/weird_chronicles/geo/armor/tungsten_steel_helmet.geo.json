@@ -1,0 +1,97 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.tungsten_steel_helmet",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 4,
+        "visible_bounds_offset": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "pivot": [
+            0.0,
+            24.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.0,
+                32.0,
+                -6.0
+              ],
+              "uv": [
+                0,
+                50
+              ],
+              "size": [
+                4,
+                2,
+                12
+              ]
+            },
+            {
+              "origin": [
+                -7.0,
+                26.0,
+                -5.0
+              ],
+              "uv": [
+                52,
+                17
+              ],
+              "mirror": true,
+              "size": [
+                2,
+                6,
+                4
+              ]
+            },
+            {
+              "origin": [
+                5.0,
+                26.0,
+                -5.0
+              ],
+              "uv": [
+                52,
+                17
+              ],
+              "size": [
+                2,
+                6,
+                4
+              ]
+            },
+            {
+              "origin": [
+                -4.5,
+                23.5,
+                -4.5
+              ],
+              "inflate": 0.5,
+              "uv": [
+                0,
+                0
+              ],
+              "size": [
+                9,
+                9,
+                9
+              ]
+            }
+          ],
+          "name": "armorHead"
+        }
+      ]
+    }
+  ]
+}

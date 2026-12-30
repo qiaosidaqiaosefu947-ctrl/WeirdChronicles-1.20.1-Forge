@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "weird_chronicles:block/entity_spawn"
+  },
+  "render_type": "minecraft:cutout"
+}

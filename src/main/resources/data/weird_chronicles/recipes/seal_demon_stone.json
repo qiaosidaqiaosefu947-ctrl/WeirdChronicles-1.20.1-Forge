@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:seal_demon_stone_chip"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:seal_demon_stone",
+    "count": 1
+  }
+}

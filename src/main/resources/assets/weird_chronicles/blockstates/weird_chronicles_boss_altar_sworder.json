@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "weird_chronicles:block/weird_chronicles_boss_altar_sworder"
+    },
+    "facing=east": {
+      "model": "weird_chronicles:block/weird_chronicles_boss_altar_sworder",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "weird_chronicles:block/weird_chronicles_boss_altar_sworder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "weird_chronicles:block/weird_chronicles_boss_altar_sworder",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "weird_chronicles:soul_talisman": {
+    "projectile": {
+      "type": "weird_chronicles:soul_talisman"
+    }
+  },
+  "weird_chronicles:talisman_damage": {
+    "projectile": {
+      "damage": 20
+    }
+  },
+  "weird_chronicles:talisman_purify": {
+    "particle": "weird_chronicles:talisman_purify",
+    "remove_effect": [
+      "minecraft:poison",
+      "minecraft:wither",
+      "minecraft:slowness",
+      "minecraft:weakness",
+      "minecraft:mining_fatigue",
+      "minecraft:nausea",
+      "minecraft:blindness",
+      "minecraft:hunger",
+      "minecraft:levitation",
+      "minecraft:darkness",
+      "weird_chronicles:miasma"
+    ]
+  },
+  "weird_chronicles:talisman_vitality": {
+    "particle": "weird_chronicles:talisman_vitality",
+    "remove_effect": [
+      "minecraft:poison",
+      "minecraft:wither",
+      "minecraft:slowness",
+      "minecraft:weakness",
+      "minecraft:mining_fatigue",
+      "minecraft:nausea",
+      "minecraft:blindness",
+      "minecraft:hunger",
+      "minecraft:levitation",
+      "minecraft:darkness",
+      "weird_chronicles:miasma"
+    ],
+    "effect": {
+      "regeneration": [
+        30,
+        1,
+        true
+      ]
+    }
+  },
+  "weird_chronicles:talisman_power": {
+    "particle": "weird_chronicles:talisman_power",
+    "effect": {
+      "strength": [
+        30,
+        1,
+        true
+      ]
+    }
+  },
+  "weird_chronicles:talisman_fire": {
+    "projectile": {
+      "particle": "weird_chronicles:talisman_fire",
+      "damage": 10,
+      "radius": 4,
+      "age": 5
+    }
+  },
+  "weird_chronicles:talisman_water": {
+    "particle": "weird_chronicles:talisman_water",
+    "effect": {
+      "resistance": [
+        3,
+        4,
+        true
+      ]
+    }
+  },
+  "weird_chronicles:talisman_mud": {
+    "projectile": {
+      "particle": "weird_chronicles:talisman_mud",
+      "effect": {
+        "slowness": [
+          10,
+          1,
+          true
+        ]
+      },
+      "radius": 4,
+      "age": 5
+    }
+  },
+  "weird_chronicles:talisman_insight": {
+    "particle": "weird_chronicles:talisman_insight",
+    "effect": {
+      "night_vision": [
+        600,
+        0,
+        true
+      ]
+    }
+  },
+  "weird_chronicles:talisman_invisibility": {
+    "particle": "weird_chronicles:talisman_invisibility",
+    "effect": {
+      "invisibility": [
+        30,
+        0,
+        true
+      ]
+    }
+  },
+  "weird_chronicles:talisman_fireproof": {
+    "particle": "weird_chronicles:talisman_fireproof",
+    "effect": {
+      "fire_resistance": [
+        30,
+        0,
+        true
+      ]
+    }
+  },
+  "weird_chronicles:talisman_agile": {
+    "particle": "weird_chronicles:talisman_agile",
+    "effect": {
+      "speed": [
+        30,
+        1,
+        true
+      ],
+      "jump_boost": [
+        30,
+        0,
+        true
+      ]
+    }
+  },
+  "weird_chronicles:firecracker_small": {
+    "projectile": {
+      "explosion": [
+        1,
+        false,
+        false
+      ],
+      "damage": 10,
+      "radius": 2,
+      "age": 0
+    }
+  },
+  "weird_chronicles:firecracker_large": {
+    "projectile": {
+      "explosion": [
+        2,
+        false,
+        true
+      ],
+      "damage": 40,
+      "radius": 2,
+      "age": 0
+    }
+  },
+  "weird_chronicles:talisman_soul_suppress": {
+    "particle": "weird_chronicles:talisman_soul_suppress",
+    "effect": {
+      "weird_chronicles:immunity_miasma": [
+        300,
+        0,
+        false
+      ]
+    }
+  },
+  "weird_chronicles:talisman_soul_damage": {
+    "projectile": {
+      "type": "weird_chronicles:talisman_soul_damage"
+    }
+  },
+  "weird_chronicles:talisman_soul_annihilate": {
+    "projectile": {
+      "type": "weird_chronicles:talisman_soul_annihilate"
+    }
+  }
+}

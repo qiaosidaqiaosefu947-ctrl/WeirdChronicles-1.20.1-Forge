@@ -1,0 +1,9 @@
+{
+  "type": "weird_chronicles:nbt_structure",
+  "config": {
+    "structure": "weird_chronicles:gaoshu_3",
+    "y_offset": -1,
+    "allow_water": false,
+    "fixed_y": -9999
+  }
+}

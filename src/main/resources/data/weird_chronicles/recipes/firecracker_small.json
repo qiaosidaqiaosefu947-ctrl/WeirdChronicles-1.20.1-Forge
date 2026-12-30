@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xox"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:paper_red"
+    },
+    "o": {
+      "item": "minecraft:gunpowder"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:firecracker_small",
+    "count": 2
+  }
+}

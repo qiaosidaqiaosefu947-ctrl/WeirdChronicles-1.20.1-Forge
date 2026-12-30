@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xxx",
+    "x x",
+    "x x"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:quality_hides"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:heroic_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:wrong_soul_fruit"
+    },
+    {
+      "item": "weird_chronicles:paper_yellow"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:talisman_soul_suppress",
+    "count": 1
+  }
+}

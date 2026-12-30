@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " x ",
+    "x x",
+    " x "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:item_chip_0"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:jade_bracelet",
+    "count": 1
+  }
+}

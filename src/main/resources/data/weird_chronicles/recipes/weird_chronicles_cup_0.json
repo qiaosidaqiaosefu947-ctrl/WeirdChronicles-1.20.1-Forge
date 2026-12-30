@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "x x",
+    "xxx"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:weird_chronicles_peach_plank"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:weird_chronicles_cup_0",
+    "count": 2
+  }
+}

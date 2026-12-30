@@ -1,0 +1,1300 @@
+{
+  "weird_chronicles:squirrel": {
+    "name": "松鼠",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      5
+    ],
+    "ranks_point": 3
+  },
+  "weird_chronicles:pheasant": {
+    "name": "夜鸡",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      5
+    ],
+    "ranks_point": 2
+  },
+  "weird_chronicles:red_fox": {
+    "name": "火狐",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      10
+    ],
+    "ranks_point": 4
+  },
+  "weird_chronicles:goat": {
+    "name": "藤羊",
+    "ranks_class": 0,
+    "ranks_level": [
+      5,
+      10
+    ],
+    "ranks_point": 6
+  },
+  "weird_chronicles:tortoise": {
+    "name": "玄铜龟",
+    "ranks_class": 0,
+    "ranks_level": [
+      8,
+      15
+    ],
+    "ranks_point": 10
+  },
+  "weird_chronicles:sword_sparrow": {
+    "name": "録天雀",
+    "ranks_class": 1,
+    "ranks_level": [
+      10,
+      20
+    ],
+    "ranks_point": 6
+  },
+  "weird_chronicles:uang": {
+    "name": "金甲虫",
+    "ranks_class": 1,
+    "ranks_level": [
+      10,
+      25
+    ],
+    "ranks_point": 13
+  },
+  "weird_chronicles:viper": {
+    "name": "毒蛇",
+    "ranks_class": 0,
+    "ranks_level": [
+      5,
+      10
+    ],
+    "ranks_point": 5
+  },
+  "weird_chronicles:boar": {
+    "name": "野猪",
+    "ranks_class": 0,
+    "ranks_level": [
+      5,
+      10
+    ],
+    "ranks_point": 7
+  },
+  "weird_chronicles:poacher": {
+    "name": "偷猎者",
+    "ranks_class": 0,
+    "ranks_level": [
+      5,
+      10
+    ],
+    "ranks_point": 7
+  },
+  "weird_chronicles:jackals_and_wolves": {
+    "name": "狛狼",
+    "ranks_class": 0,
+    "ranks_level": [
+      10,
+      15
+    ],
+    "ranks_point": 7
+  },
+  "weird_chronicles:grizzly": {
+    "name": "天铁熊",
+    "ranks_class": 0,
+    "ranks_level": [
+      10,
+      15
+    ],
+    "ranks_point": 15
+  },
+  "weird_chronicles:python": {
+    "name": "蚺蛇",
+    "ranks_class": 0,
+    "ranks_level": [
+      10,
+      15
+    ],
+    "ranks_point": 11
+  },
+  "weird_chronicles:lizard": {
+    "name": "蜥蜴",
+    "ranks_class": 0,
+    "ranks_level": [
+      10,
+      15
+    ],
+    "ranks_point": 11
+  },
+  "weird_chronicles:evil_slave": {
+    "name": "恶奴",
+    "ranks_class": 0,
+    "ranks_level": [
+      10,
+      20
+    ],
+    "ranks_point": 9
+  },
+  "weird_chronicles:mountain_bandit": {
+    "name": "山匪",
+    "ranks_class": 0,
+    "ranks_level": [
+      10,
+      20
+    ],
+    "ranks_point": 9
+  },
+  "weird_chronicles:sword_lion": {
+    "name": "剑狮",
+    "ranks_class": 1,
+    "ranks_level": [
+      15,
+      25
+    ],
+    "ranks_point": 16
+  },
+  "weird_chronicles:sword_tiger": {
+    "name": "剑虎",
+    "ranks_class": 1,
+    "ranks_level": [
+      15,
+      25
+    ],
+    "ranks_point": 16
+  },
+  "weird_chronicles:sword_rhinoceros": {
+    "name": "剑犀",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 30
+  },
+  "weird_chronicles:sword_soul": {
+    "name": "剑灵",
+    "ranks_class": 1,
+    "ranks_level": [
+      10,
+      25
+    ],
+    "ranks_point": 24
+  },
+  "weird_chronicles:ghost_red": {
+    "name": "红灯鬼",
+    "ranks_class": 1,
+    "ranks_level": [
+      1,
+      25
+    ],
+    "ranks_point": 30
+  },
+  "weird_chronicles:demon": {
+    "name": "心魔",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 40
+  },
+  "weird_chronicles:beggar": {
+    "name": "乞丐",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      1
+    ],
+    "ranks_point": 5,
+    "store": {
+      "buy": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:weird_chronicles",
+            "count": 1
+          },
+          "money": [
+            20,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:gossip_compass",
+            "count": 1
+          },
+          "money": [
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:seal_demon_scroll",
+            "count": 1
+          },
+          "money": [
+            0,
+            50,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "weird_chronicles:hunter": {
+    "name": "猎人",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      1
+    ],
+    "ranks_point": 5,
+    "store": {
+      "buy": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:beast_meat_cooked",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:increase_stone",
+            "count": 1
+          },
+          "money": [
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:pig_bait",
+            "count": 1
+          },
+          "money": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_beast_meat_cooked",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:repair_stone",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "sell": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:bone",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_bone",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:poacher_weapon",
+            "count": 1
+          },
+          "money": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:hides",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_hides",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "weird_chronicles:waiter": {
+    "name": "店小二",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      1
+    ],
+    "ranks_point": 5,
+    "store": {
+      "buy": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:beast_meat_cooked",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:increase_stone",
+            "count": 1
+          },
+          "money": [
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:liquor",
+            "count": 1
+          },
+          "money": [
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_beast_meat_cooked",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:repair_stone",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "sell": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:bone",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_bone",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:mountain_weapon",
+            "count": 1
+          },
+          "money": [
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:hides",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_hides",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "weird_chronicles:islander": {
+    "name": "岛民",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      1
+    ],
+    "ranks_point": 5,
+    "store": {
+      "buy": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:beast_meat_cooked",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:increase_stone",
+            "count": 1
+          },
+          "money": [
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:antidote",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_beast_meat_cooked",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:repair_stone",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "sell": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:bone",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_bone",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:evil_slave_weapon",
+            "count": 1
+          },
+          "money": [
+            12,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:hides",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_hides",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "weird_chronicles:secret_woman": {
+    "name": "神秘女子",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      1
+    ],
+    "ranks_point": 5,
+    "store": {
+      "buy": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:peach_hairpin",
+            "count": 1
+          },
+          "money": [
+            0,
+            50,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:protection_scroll",
+            "count": 1
+          },
+          "money": [
+            0,
+            0,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  "weird_chronicles:sword_idiot": {
+    "name": "剑仆",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      1
+    ],
+    "ranks_point": 5,
+    "store": {
+      "buy": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:beast_meat_cooked",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:increase_stone",
+            "count": 1
+          },
+          "money": [
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:repair_stone",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_beast_meat_cooked",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "sell": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:bone",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_bone",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:demon_sword_chip",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:hides",
+            "count": 1
+          },
+          "money": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_hides",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "weird_chronicles:teleport_stone": {
+    "name": "传送石",
+    "ranks_class": 4,
+    "ranks_level": [
+      0,
+      0
+    ],
+    "ranks_point": 114514
+  },
+  "weird_chronicles:a_song": {
+    "name": "阿松",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 100
+  },
+  "weird_chronicles:island_master": {
+    "name": "岛主",
+    "ranks_class": 2,
+    "ranks_level": [
+      30,
+      35
+    ],
+    "ranks_point": 200,
+    "ignore_scale": true
+  },
+  "weird_chronicles:evil_sworder": {
+    "name": "邪剑仙",
+    "ranks_class": 2,
+    "ranks_level": [
+      30,
+      35
+    ],
+    "ranks_point": 300,
+    "ignore_scale": true
+  },
+  "weird_chronicles:boar_king": {
+    "name": "封豕",
+    "ranks_class": 0,
+    "ranks_level": [
+      15,
+      20
+    ],
+    "ranks_point": 24
+  },
+  "weird_chronicles:red_tiger": {
+    "name": "赤虎",
+    "ranks_class": 0,
+    "ranks_level": [
+      15,
+      20
+    ],
+    "ranks_point": 46
+  },
+  "weird_chronicles:peach_fairy": {
+    "name": "桃灵妖",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 100
+  },
+  "weird_chronicles:rattan": {
+    "name": "树藤",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 40
+  },
+  "weird_chronicles:sworder": {
+    "name": "剑魔",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 160,
+    "ignore_scale": true
+  },
+  "weird_chronicles:chain_iron_man": {
+    "name": "守门人",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 700,
+    "ignore_scale": true
+  },
+  "weird_chronicles:chain_iron_beast": {
+    "name": "链铁兽",
+    "ranks_class": 2,
+    "ranks_level": [
+      30,
+      35
+    ],
+    "ranks_point": 1000,
+    "ignore_scale": true
+  },
+  "weird_chronicles:nianshow": {
+    "name": "年兽",
+    "ignore_ranks": true
+  },
+  "weird_chronicles:jade_ender_dragon": {
+    "name": "仙玉影龙",
+    "ranks_class": 2,
+    "ranks_level": [
+      30,
+      35
+    ],
+    "ranks_point": 300
+  },
+  "weird_chronicles:meteor_wither": {
+    "name": "陨星凋零",
+    "ranks_class": 2,
+    "ranks_level": [
+      30,
+      35
+    ],
+    "ranks_point": 300
+  },
+  "weird_chronicles:bamboo_ghost": {
+    "name": "竹叶鬼",
+    "ranks_class": 1,
+    "ranks_level": [
+      1,
+      25
+    ],
+    "ranks_point": 400
+  },
+  "weird_chronicles:greed_ghost": {
+    "name": "贪财鬼",
+    "ranks_class": 1,
+    "ranks_level": [
+      1,
+      25
+    ],
+    "ranks_point": 200
+  },
+  "weird_chronicles:demon_tree_spirit": {
+    "name": "封魔木",
+    "ranks_class": 1,
+    "ranks_level": [
+      1,
+      25
+    ],
+    "ranks_point": 1000
+  },
+  "weird_chronicles:demon_spider": {
+    "name": "魔化蛛",
+    "ranks_class": 1,
+    "ranks_level": [
+      1,
+      25
+    ],
+    "ranks_point": 400
+  },
+  "weird_chronicles:demon_scorpion": {
+    "name": "魔化蝎",
+    "ranks_class": 1,
+    "ranks_level": [
+      1,
+      25
+    ],
+    "ranks_point": 400
+  },
+  "weird_chronicles:ghost": {
+    "name": "灯鬼",
+    "ranks_class": 1,
+    "ranks_level": [
+      1,
+      25
+    ],
+    "ranks_point": 200
+  },
+  "weird_chronicles:goblin": {
+    "name": "精怪",
+    "ranks_class": 1,
+    "ranks_level": [
+      1,
+      25
+    ],
+    "ranks_point": 300
+  },
+  "weird_chronicles:zombie_qing": {
+    "name": "跳尸",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 320
+  },
+  "weird_chronicles:zombie_red": {
+    "name": "红僵",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 400
+  },
+  "weird_chronicles:zombie_white": {
+    "name": "白僵",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 400
+  },
+  "weird_chronicles:zombie_green": {
+    "name": "绿僵",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 400
+  },
+  "weird_chronicles:zombie_worm": {
+    "name": "尸虫",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 30
+  },
+  "weird_chronicles:stele_spirit": {
+    "name": "碑灵",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 1000
+  },
+  "weird_chronicles:magic_bear": {
+    "name": "魔熊",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 500
+  },
+  "weird_chronicles:prison_wolf": {
+    "name": "狱狼",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 400
+  },
+  "weird_chronicles:black_fox": {
+    "name": "玄狐",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 520
+  },
+  "weird_chronicles:dead_tiger": {
+    "name": "尸虎",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 600
+  },
+  "weird_chronicles:specter": {
+    "name": "幽魂",
+    "ranks_class": 1,
+    "ranks_level": [
+      20,
+      25
+    ],
+    "ranks_point": 600
+  },
+  "weird_chronicles:cow_head_man": {
+    "name": "牛头",
+    "ranks_class": 1,
+    "ranks_level": [
+      25,
+      25
+    ],
+    "ranks_point": 4000
+  },
+  "weird_chronicles:horse_head_man": {
+    "name": "马面",
+    "ranks_class": 1,
+    "ranks_level": [
+      25,
+      25
+    ],
+    "ranks_point": 4000
+  },
+  "weird_chronicles:white_minister": {
+    "name": "白无常",
+    "ranks_class": 2,
+    "ranks_level": [
+      25,
+      25
+    ],
+    "ranks_point": 4500
+  },
+  "weird_chronicles:black_minister": {
+    "name": "黑无常",
+    "ranks_class": 2,
+    "ranks_level": [
+      25,
+      25
+    ],
+    "ranks_point": 5500
+  },
+  "weird_chronicles:taoist_lin": {
+    "name": "道士",
+    "ranks_class": 2,
+    "ranks_level": [
+      25,
+      25
+    ],
+    "ranks_point": -1000,
+    "ignore_scale": true
+  },
+  "weird_chronicles:weird_traveler": {
+    "name": "异人",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      1
+    ],
+    "ranks_point": 5,
+    "store": {
+      "buy": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:wrong_soul_fruit",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:talisman_soul_suppress",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:increase_stone",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:quality_beast_meat_cooked",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:talisman_soul_damage",
+            "count": 1
+          },
+          "money": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:protection_scroll",
+            "count": 1
+          },
+          "money": [
+            0,
+            0,
+            10
+          ]
+        }
+      ],
+      "sell": [
+        {
+          "item": {
+            "itemName": "weird_chronicles:dark_soul_soil",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:zombie_claw",
+            "count": 1
+          },
+          "money": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:item_chip_1",
+            "count": 1
+          },
+          "money": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:dark_soul_crystal",
+            "count": 1
+          },
+          "money": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:rotten_meat",
+            "count": 1
+          },
+          "money": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "item": {
+            "itemName": "weird_chronicles:item_core_1",
+            "count": 1
+          },
+          "money": [
+            0,
+            15,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "weird_chronicles:mengpo": {
+    "name": "孟婆",
+    "ranks_class": 0,
+    "ranks_level": [
+      1,
+      1
+    ],
+    "ranks_point": 5
+  },
+  "weird_chronicles:drought_demon": {
+    "name": "旱魃",
+    "ranks_class": 2,
+    "ranks_level": [
+      30,
+      35
+    ],
+    "ranks_point": 6500,
+    "ignore_scale": true
+  },
+  "weird_chronicles:disaster_fox": {
+    "name": "灾祸妖狐",
+    "ranks_class": 2,
+    "ranks_level": [
+      30,
+      35
+    ],
+    "ranks_point": 7500,
+    "ignore_scale": true
+  },
+  "weird_chronicles:zhongkui": {
+    "name": "钟馗",
+    "ranks_class": 2,
+    "ranks_level": [
+      30,
+      35
+    ],
+    "ranks_point": 60000,
+    "ignore_scale": true
+  },
+  "weird_chronicles:zhongkui_s": {
+    "name": "重伤的钟馗",
+    "ranks_class": 2,
+    "ranks_level": [
+      30,
+      35
+    ],
+    "ranks_point": 6000,
+    "ignore_scale": true
+  }
+}

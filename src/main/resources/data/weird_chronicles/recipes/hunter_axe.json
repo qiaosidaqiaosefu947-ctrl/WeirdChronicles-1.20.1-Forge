@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "oo ",
+    "oux",
+    " u "
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:hides"
+    },
+    "u": {
+      "item": "minecraft:stick"
+    },
+    "o": {
+      "item": "weird_chronicles:bone"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:hunter_axe",
+    "count": 1
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "black_minister": {
+    "subtitle": "subtitles.weird_chronicles.black_minister",
+    "sounds": [
+      "weird_chronicles:black_minister"
+    ]
+  },
+  "branches_attack": {
+    "subtitle": "subtitles.weird_chronicles.branches_attack",
+    "sounds": [
+      "weird_chronicles:branches_attack"
+    ]
+  },
+  "cow_head_man": {
+    "subtitle": "subtitles.weird_chronicles.cow_head_man",
+    "sounds": [
+      "weird_chronicles:cow_head_man"
+    ]
+  },
+  "demon_spider": {
+    "subtitle": "subtitles.weird_chronicles.demon_spider",
+    "sounds": [
+      "weird_chronicles:demon_spider"
+    ]
+  },
+  "demon_tree_spirit": {
+    "subtitle": "subtitles.weird_chronicles.demon_tree_spirit",
+    "sounds": [
+      "weird_chronicles:demon_tree_spirit"
+    ]
+  },
+  "disaster_fox": {
+    "subtitle": "subtitles.weird_chronicles.disaster_fox",
+    "sounds": [
+      "weird_chronicles:disaster_fox"
+    ]
+  },
+  "disaster_fox_1": {
+    "subtitle": "subtitles.weird_chronicles.disaster_fox_1",
+    "sounds": [
+      "weird_chronicles:disaster_fox_1"
+    ]
+  },
+  "drought_demon": {
+    "subtitle": "subtitles.weird_chronicles.drought_demon",
+    "sounds": [
+      "weird_chronicles:drought_demon"
+    ]
+  },
+  "ghost": {
+    "subtitle": "subtitles.weird_chronicles.ghost",
+    "sounds": [
+      "weird_chronicles:ghost"
+    ]
+  },
+  "goblin": {
+    "subtitle": "subtitles.weird_chronicles.goblin",
+    "sounds": [
+      "weird_chronicles:goblin"
+    ]
+  },
+  "greed_ghost": {
+    "subtitle": "subtitles.weird_chronicles.greed_ghost",
+    "sounds": [
+      "weird_chronicles:greed_ghost"
+    ]
+  },
+  "lizard": {
+    "subtitle": "subtitles.weird_chronicles.lizard",
+    "sounds": [
+      "weird_chronicles:lizard"
+    ]
+  },
+  "mengpo": {
+    "subtitle": "subtitles.weird_chronicles.mengpo",
+    "sounds": [
+      "weird_chronicles:mengpo"
+    ]
+  },
+  "prison_wolf": {
+    "subtitle": "subtitles.weird_chronicles.prison_wolf",
+    "sounds": [
+      "weird_chronicles:prison_wolf"
+    ]
+  },
+  "python": {
+    "subtitle": "subtitles.weird_chronicles.python",
+    "sounds": [
+      "weird_chronicles:python"
+    ]
+  },
+  "specter": {
+    "subtitle": "subtitles.weird_chronicles.specter",
+    "sounds": [
+      "weird_chronicles:specter"
+    ]
+  },
+  "stele_spirit": {
+    "subtitle": "subtitles.weird_chronicles.stele_spirit",
+    "sounds": [
+      "weird_chronicles:stele_spirit"
+    ]
+  },
+  "sword_lion": {
+    "subtitle": "subtitles.weird_chronicles.sword_lion",
+    "sounds": [
+      "weird_chronicles:sword_lion"
+    ]
+  },
+  "sword_rhinoceros": {
+    "subtitle": "subtitles.weird_chronicles.sword_rhinoceros",
+    "sounds": [
+      "weird_chronicles:sword_rhinoceros"
+    ]
+  },
+  "sword_soul": {
+    "subtitle": "subtitles.weird_chronicles.sword_soul",
+    "sounds": [
+      "weird_chronicles:sword_soul"
+    ]
+  },
+  "sword_tiger": {
+    "subtitle": "subtitles.weird_chronicles.sword_tiger",
+    "sounds": [
+      "weird_chronicles:sword_tiger"
+    ]
+  },
+  "taoist_lin": {
+    "subtitle": "subtitles.weird_chronicles.taoist_lin",
+    "sounds": [
+      "weird_chronicles:taoist_lin"
+    ]
+  },
+  "uang": {
+    "subtitle": "subtitles.weird_chronicles.uang",
+    "sounds": [
+      "weird_chronicles:uang"
+    ]
+  },
+  "viper": {
+    "subtitle": "subtitles.weird_chronicles.viper",
+    "sounds": [
+      "weird_chronicles:viper"
+    ]
+  },
+  "weird_traveler": {
+    "subtitle": "subtitles.weird_chronicles.weird_traveler",
+    "sounds": [
+      "weird_chronicles:weird_traveler"
+    ]
+  },
+  "zhongkui": {
+    "subtitle": "subtitles.weird_chronicles.zhongkui",
+    "sounds": [
+      "weird_chronicles:zhongkui"
+    ]
+  },
+  "zombie_qing": {
+    "subtitle": "subtitles.weird_chronicles.zombie_qing",
+    "sounds": [
+      "weird_chronicles:zombie_qing"
+    ]
+  }
+}

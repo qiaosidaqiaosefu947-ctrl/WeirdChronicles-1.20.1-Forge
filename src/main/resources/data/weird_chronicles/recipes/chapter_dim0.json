@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:chapter_chip_dim0"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:chapter_dim0",
+    "count": 1
+  }
+}

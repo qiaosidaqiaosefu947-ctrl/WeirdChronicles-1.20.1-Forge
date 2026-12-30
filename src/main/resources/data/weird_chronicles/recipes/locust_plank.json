@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:locust_log"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:locust_plank",
+    "count": 4
+  }
+}

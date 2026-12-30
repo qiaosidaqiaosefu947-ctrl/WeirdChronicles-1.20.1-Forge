@@ -1,0 +1,318 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.weird_chronicles_item.first_person_attack": {
+      "bones": {
+        "item": {
+          "position": {
+            "0.0": [
+              0,
+              6,
+              0
+            ],
+            "0.35": [
+              0,
+              5,
+              -1
+            ],
+            "0.7": [
+              0,
+              6,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              35,
+              70,
+              0
+            ],
+            "0.35": [
+              133.8226,
+              59.61153,
+              29.20666
+            ],
+            "0.7": [
+              35,
+              70,
+              0
+            ]
+          },
+          "scale": 0.75
+        }
+      },
+      "animation_length": 0.7,
+      "anim_time_update": "query.anim_time * 0.7",
+      "loop": true
+    },
+    "animation.weird_chronicles_item.first_person_hold_firecracker_sword": {
+      "bones": {
+        "item": {
+          "position": [
+            0,
+            12,
+            0
+          ],
+          "rotation": [
+            -90,
+            70,
+            0
+          ],
+          "scale": 0.75
+        }
+      },
+      "loop": true,
+      "animation_length": 1.0
+    },
+    "animation.weird_chronicles_item.first_person_hold": {
+      "bones": {
+        "item": {
+          "position": [
+            0,
+            6,
+            0
+          ],
+          "rotation": [
+            35,
+            70,
+            0
+          ],
+          "scale": 0.75
+        }
+      },
+      "loop": true,
+      "animation_length": 1.0
+    },
+    "animation.weird_chronicles_item.first_person_attack_firecracker_sword": {
+      "bones": {
+        "item": {
+          "position": {
+            "0.0": [
+              0,
+              12,
+              0
+            ],
+            "0.35": [
+              0,
+              11,
+              -1
+            ],
+            "0.7": [
+              0,
+              12,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              -90,
+              70,
+              0
+            ],
+            "0.35": [
+              -133.8226,
+              59.61153,
+              29.20666
+            ],
+            "0.7": [
+              -90,
+              70,
+              0
+            ]
+          },
+          "scale": 0.75
+        }
+      },
+      "animation_length": 0.7,
+      "anim_time_update": "query.anim_time * 0.7",
+      "loop": true
+    },
+    "animation.weird_chronicles_item.first_person_hold_lantern_sword": {
+      "bones": {
+        "item": {
+          "position": [
+            0,
+            12,
+            0
+          ],
+          "rotation": [
+            90,
+            70,
+            0
+          ],
+          "scale": 0.75
+        }
+      },
+      "loop": true,
+      "animation_length": 1.0
+    },
+    "animation.weird_chronicles_item.effect_stone_ring_sword": {
+      "bones": {
+        "huo4": {
+          "scale": {
+            "0.36": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.48": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "huo5": {
+          "scale": {
+            "0.48": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.6": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        "huo1": {
+          "scale": {
+            "0.0": [
+              1,
+              1,
+              1
+            ],
+            "0.12": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "huo2": {
+          "scale": {
+            "0.12": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.24": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "huo3": {
+          "scale": {
+            "0.24": {
+              "pre": [
+                0,
+                0,
+                0
+              ],
+              "post": [
+                1,
+                1,
+                1
+              ]
+            },
+            "0.36": {
+              "pre": [
+                1,
+                1,
+                1
+              ],
+              "post": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "yan": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.32": [
+              0,
+              0,
+              0
+            ],
+            "0.6": [
+              0,
+              0,
+              0
+            ]
+          },
+          "scale": {
+            "0.0": [
+              1,
+              1,
+              1
+            ],
+            "0.32": [
+              1.1,
+              1.1,
+              1.1
+            ],
+            "0.6": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "animation_length": 0.6,
+      "loop": true
+    }
+  }
+}

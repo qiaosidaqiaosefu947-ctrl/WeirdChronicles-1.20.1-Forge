@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "weird_chronicles:dark_soul_stone"
+    }
+  ],
+  "result": {
+    "item": "weird_chronicles:dark_soul_brick",
+    "count": 4
+  }
+}

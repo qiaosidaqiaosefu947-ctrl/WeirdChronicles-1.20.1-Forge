@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " x ",
+    " x ",
+    "xxx"
+  ],
+  "key": {
+    "x": {
+      "item": "weird_chronicles:demon_sword_chip"
+    }
+  },
+  "result": {
+    "item": "weird_chronicles:demon_sword_hilt",
+    "count": 1
+  }
+}
