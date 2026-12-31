@@ -78,11 +78,26 @@ public final class WeirdKeyBindings {
             }
 
             if (mc.screen == null && KEY_RADIAL_MENU.consumeClick()) {
-                mc.setScreen(new WeirdRadialMenuScreen(KEY_RADIAL_MENU));
+                if (hasWeirdChroniclesBook(player)) {
+                    mc.setScreen(new WeirdRadialMenuScreen(KEY_RADIAL_MENU));
+                }
             }
 
             handleQinggongClientInput(mc, player);
         }
+    }
+
+    private static boolean hasWeirdChroniclesBook(LocalPlayer player) {
+        for (int i = 0; i < player.getInventory().getContainerSize(); i++) {
+            var stack = player.getInventory().getItem(i);
+            if (!stack.isEmpty()) {
+                var key = net.minecraftforge.registries.ForgeRegistries.ITEMS.getKey(stack.getItem());
+                if (key != null && "weird_chronicles:weird_chronicles".equals(key.toString())) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 
     private static void handleQinggongClientInput(Minecraft mc, LocalPlayer player) {

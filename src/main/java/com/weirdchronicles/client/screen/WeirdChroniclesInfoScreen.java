@@ -412,7 +412,7 @@ public class WeirdChroniclesInfoScreen extends Screen {
         int contentY = uiY + topBarH + 2;
         int contentH = uiH - topBarH - 4;
         RealmEntry sel = REALMS.get(Math.max(0, Math.min(selectedRealmIdx, REALMS.size() - 1)));
-        boolean selUnlocked = ClientHudState.hasChapter(sel.chapter());
+        boolean selUnlocked = true;
 
         // Left preview card using authentic 9-sliced left_bar.png
         int cardX = uiX + 2;
@@ -455,7 +455,7 @@ public class WeirdChroniclesInfoScreen extends Screen {
             int[] rect = realmButtonRect(r);
             int bx = rect[0], by = rect[1], bw = rect[2], bh = rect[3];
 
-            boolean unlocked = ClientHudState.hasChapter(r.chapter());
+            boolean unlocked = true;
             boolean active = (i == selectedRealmIdx);
             boolean hovered = inRect(mouseX, mouseY, bx, by, bw, bh);
 
@@ -677,9 +677,6 @@ public class WeirdChroniclesInfoScreen extends Screen {
 
         if (inRect(mouseX, mouseY, goBtnX, goBtnY, goBtnW, goBtnH)) {
             RealmEntry sel = REALMS.get(Math.max(0, Math.min(selectedRealmIdx, REALMS.size() - 1)));
-            boolean creative = Minecraft.getInstance().player != null && Minecraft.getInstance().player.isCreative();
-            boolean unlocked = "overworld".equals(sel.dimKey()) || creative || ClientHudState.hasChapter(sel.chapter());
-            if (!unlocked) return true;
             if ("demon_seal".equals(sel.dimKey())) {
                 Minecraft.getInstance().setScreen(new WeirdTowerTeleportScreen(ClientHudState.towerClearedFloor));
             } else {

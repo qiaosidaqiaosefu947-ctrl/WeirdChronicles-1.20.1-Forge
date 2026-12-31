@@ -44,8 +44,8 @@ public class WeirdDimensionTeleportScreen extends Screen {
             int row = i / 2;
             int x = col == 0 ? cx - 144 : cx + 4;
             int y = startY + row * 24;
-            boolean unlocked = ClientHudState.hasChapter(d[2]);
-            String label = unlocked ? "§a" + d[1] : "§8[未解锁] " + d[1];
+            boolean unlocked = true;
+            String label = "§a" + d[1];
             Button btn = Button.builder(Component.literal(label), b -> {
                 ModNetwork.sendToServer(new WeirdActionPacket(WeirdActionPacket.Action.TELEPORT_DIMENSION, d[0], 0, false));
                 this.onClose();

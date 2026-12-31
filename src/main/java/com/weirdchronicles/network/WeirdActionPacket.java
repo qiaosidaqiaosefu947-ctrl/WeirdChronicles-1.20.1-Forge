@@ -319,24 +319,19 @@ public class WeirdActionPacket {
         return false;
     }
 
-    private static boolean isHoldingBook(ServerPlayer player) {
-        ResourceLocation mainKey = ForgeRegistries.ITEMS.getKey(player.getMainHandItem().getItem());
-        ResourceLocation offKey = ForgeRegistries.ITEMS.getKey(player.getOffhandItem().getItem());
-        return (mainKey != null && "weird_chronicles:weird_chronicles".equals(mainKey.toString()))
-                || (offKey != null && "weird_chronicles:weird_chronicles".equals(offKey.toString()));
+    private static boolean hasBookInInventory(ServerPlayer player) {
+        for (int i = 0; i < player.getInventory().getContainerSize(); i++) {
+            var stack = player.getInventory().getItem(i);
+            if (!stack.isEmpty()) {
+                ResourceLocation k = ForgeRegistries.ITEMS.getKey(stack.getItem());
+                if (k != null && "weird_chronicles:weird_chronicles".equals(k.toString())) return true;
+            }
+        }
+        return false;
     }
 
     private static boolean canAccessTowerTeleport(ServerPlayer player) {
         if (player.isCreative() || player.hasPermissions(2)) return true;
-        boolean globalSeal = player.getServer() != null
-                && QuestSavedData.get(player.getServer().overworld()).hasUnlockedChapter("封魔");
-        boolean hasChapter = globalSeal || player.getCapability(WeirdPlayerDataProvider.PLAYER_DATA)
-                .map(d -> d.hasChapter("封魔")).orElse(false);
-        if (ModDimensions.DEMON_SEAL.equals(player.level().dimension())) {
-            // In-tower floor switching works with unlocked chapter, nearby teleport_stone, or holding the book
-            return hasChapter || hasNearbyTeleportStone(player) || isHoldingBook(player);
-        }
-        if (!hasChapter) return false;
-        return hasNearbyTeleportStone(player) || isHoldingBook(player);
+        return hasBookInInventory(player) || hasNearbyTeleportStone(player);
     }
 }

@@ -188,18 +188,7 @@ public final class IncreaseAndAppraisalService {
         if (targetKey == null) return;
         if (player.level().dimension().equals(targetKey)) return;
 
-        // Enforce chapter unlock on server side (matching WeirdChroniclesInfo.py L199)
-        if (!"overworld".equals(dimKeyName) && !player.isCreative()) {
-            String requiredChapter = DIM_KEY_TO_CHAPTER.get(dimKeyName);
-            boolean globalUnlocked = requiredChapter == null
-                    || QuestSavedData.get(player.getServer().overworld()).hasUnlockedChapter(requiredChapter);
-            boolean unlocked = globalUnlocked || player.getCapability(WeirdPlayerDataProvider.PLAYER_DATA)
-                    .map(d -> d.hasChapter(requiredChapter)).orElse(false);
-            if (!unlocked) {
-                player.sendSystemMessage(Component.literal("§c尚未解锁位面 [§f" + requiredChapter + "§c]，请先获取并使用对应篇章！"));
-                return;
-            }
-        }
+        // All game modes can freely teleport via the WeirdChronicles book without chapter lock.
 
         ServerLevel target = player.getServer().getLevel(targetKey);
         if (target == null) return;
