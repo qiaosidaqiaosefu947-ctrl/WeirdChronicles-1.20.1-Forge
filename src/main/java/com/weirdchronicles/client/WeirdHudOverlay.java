@@ -25,7 +25,7 @@ public final class WeirdHudOverlay {
         Minecraft mc = Minecraft.getInstance();
         if (mc.player == null || mc.options.hideGui) return;
 
-        // Miasma warning edge overlay + banner (always shown when afflicted by Miasma)
+        // Miasma edge overlay (matches original Bedrock HUD without extra top banner text)
         if (mc.player.hasEffect(ModEffects.MIASMA.get())) {
             int border = 14;
             int tint = 0x554B145C;
@@ -33,7 +33,6 @@ public final class WeirdHudOverlay {
             gfx.fill(0, height - border, width, height, tint);
             gfx.fill(0, border, border, height - border, tint);
             gfx.fill(width - border, border, width, height - border, tint);
-            gfx.drawCenteredString(mc.font, "§5§l[瘴气侵蚀] §d请装备寿衣、服药或解锁阴曹地府篇章！", width / 2, 18, 0xFFDDAAFF);
         }
 
         if (!ClientHudState.hudVisible) return;
