@@ -23,11 +23,15 @@ public class WeirdCommands {
             .requires(src -> src.hasPermission(2))
             .then(Commands.literal("tp")
                 .then(Commands.argument("dimension", StringArgumentType.word())
-                    .suggests((ctx, builder) -> SharedSuggestionProvider.suggest(ModDimensions.ALL.keySet(), builder))
+                    .suggests((ctx, builder) -> {
+                        java.util.List<String> dims = new java.util.ArrayList<>(ModDimensions.ALL.keySet());
+                        dims.add(0, "overworld");
+                        return SharedSuggestionProvider.suggest(dims, builder);
+                    })
                     .executes(ctx -> {
                         ServerPlayer player = ctx.getSource().getPlayerOrException();
                         String dimName = StringArgumentType.getString(ctx, "dimension");
-                        ResourceKey<Level> key = ModDimensions.ALL.get(dimName);
+                        ResourceKey<Level> key = "overworld".equals(dimName) ? Level.OVERWORLD : ModDimensions.ALL.get(dimName);
                         if (key == null) {
                             ctx.getSource().sendFailure(Component.translatable("command." + WeirdChroniclesMod.MOD_ID + ".tp.fail", dimName));
                             return 0;
@@ -37,7 +41,9 @@ public class WeirdCommands {
                             ctx.getSource().sendFailure(Component.translatable("command." + WeirdChroniclesMod.MOD_ID + ".tp.fail", dimName));
                             return 0;
                         }
-                        DimensionStructureService.ensureDimensionStructures(target, dimName);
+                        if (!"overworld".equals(dimName)) {
+                            DimensionStructureService.ensureDimensionStructures(target, dimName);
+                        }
                         double tx = 0.5, ty = 100.0, tz = 0.5;
                         if ("demon_seal".equals(dimName)) {
                             tx = 32.5; ty = 5.0; tz = 32.5;

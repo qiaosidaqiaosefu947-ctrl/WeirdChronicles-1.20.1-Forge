@@ -677,7 +677,9 @@ public class WeirdChroniclesInfoScreen extends Screen {
 
         if (inRect(mouseX, mouseY, goBtnX, goBtnY, goBtnW, goBtnH)) {
             RealmEntry sel = REALMS.get(Math.max(0, Math.min(selectedRealmIdx, REALMS.size() - 1)));
-            if (!ClientHudState.hasChapter(sel.chapter())) return true;
+            boolean creative = Minecraft.getInstance().player != null && Minecraft.getInstance().player.isCreative();
+            boolean unlocked = "overworld".equals(sel.dimKey()) || creative || ClientHudState.hasChapter(sel.chapter());
+            if (!unlocked) return true;
             if ("demon_seal".equals(sel.dimKey())) {
                 Minecraft.getInstance().setScreen(new WeirdTowerTeleportScreen(ClientHudState.towerClearedFloor));
             } else {
