@@ -45,7 +45,7 @@
 
 1. 克隆本仓库：
    ```bash
-   git clone https://github.com/qiaosidaqiaosefu947-ctrl/WeirdChronicles-1.20.1-Forge.git
+   git clone https://github.com/songhuquan/WeirdChronicles-1.20.1-Forge.git
    cd WeirdChronicles-1.20.1-Forge
    ```
 2. 使用本地 **Gradle 8.x**（配合 `JDK 17`）执行构建：
