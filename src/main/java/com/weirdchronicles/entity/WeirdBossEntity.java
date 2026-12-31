@@ -24,6 +24,7 @@ public class WeirdBossEntity extends WeirdMonsterEntity {
                            String idleAnim, String moveAnim) {
         super(type, level, geoFile, textureFile, animationFile, idleAnim, moveAnim);
         this.bossBar = new ServerBossEvent(this.getDisplayName(), BossEvent.BossBarColor.PURPLE, BossEvent.BossBarOverlay.PROGRESS);
+        this.bossBar.setVisible(false);
         this.setPersistenceRequired();
     }
 
@@ -62,7 +63,7 @@ public class WeirdBossEntity extends WeirdMonsterEntity {
     @Override
     public void startSeenByPlayer(ServerPlayer player) {
         super.startSeenByPlayer(player);
-        this.bossBar.addPlayer(player);
+        // Boss bar disabled to keep top HUD clean when multiple elite/boss mobs are nearby.
     }
 
     @Override

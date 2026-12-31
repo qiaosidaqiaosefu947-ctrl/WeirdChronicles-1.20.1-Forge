@@ -85,8 +85,8 @@ public final class DimensionMobSpawnService {
         if ("demon_seal".equals(dimPath)) {
             return;
         }
-        // Run every 5 seconds (100 ticks)
-        if (level.getGameTime() % 100L != 0L) {
+        // Run every 12 seconds (240 ticks) to prevent mob overcrowding
+        if (level.getGameTime() % 240L != 0L) {
             return;
         }
         List<ServerPlayer> players = level.players();
@@ -111,7 +111,7 @@ public final class DimensionMobSpawnService {
             if (player.isSpectator()) continue;
             AABB nearbyBox = player.getBoundingBox().inflate(48.0);
             int nearbyMobs = level.getEntitiesOfClass(Mob.class, nearbyBox).size();
-            if (nearbyMobs >= 18) continue;
+            if (nearbyMobs >= 8) continue;
 
             int roll = rand.nextInt(totalWeight);
             SpawnRule chosen = candidates.get(0);
@@ -139,7 +139,7 @@ public final class DimensionMobSpawnService {
             int light = level.getMaxLocalRawBrightness(spawnPos);
             if (light < chosen.minLight() || light > chosen.maxLight()) continue;
 
-            int count = chosen.minCount() + rand.nextInt(Math.max(1, chosen.maxCount() - chosen.minCount() + 1));
+            int count = Math.min(2, chosen.minCount() + rand.nextInt(Math.max(1, chosen.maxCount() - chosen.minCount() + 1)));
             for (int i = 0; i < count; i++) {
                 Entity ent = type.create(level);
                 if (ent == null) break;
